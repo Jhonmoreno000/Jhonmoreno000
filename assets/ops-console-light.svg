@@ -29,17 +29,17 @@
   <text x="28" y="62" class="mono" font-size="9.2" font-weight="800" fill="#64748b" letter-spacing="1.2">01 // ULTIMOS COMMITS VERIFICADOS (GITHUB REST API)</text>
   <g transform="translate(28, 84)">
         <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#f1f5f9" stroke="#059669" stroke-width="1.1"/>
-        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#059669">12a0b15</text>
+        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#059669">3fbaaf9</text>
         <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#0f172a">D&amp;D-TEXTIL</text>
-        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-11-22</text>
-        <text x="76" y="15" class="sans" font-size="11" fill="#334155">docs(merge): reflejar WebSockets (8082), auditoria_sistema y...</text>
+        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-11-30</text>
+        <text x="76" y="15" class="sans" font-size="11" fill="#334155">merge(main): integrar modulo de retazos y precision decimal d...</text>
       </g>
   <g transform="translate(28, 122)">
         <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#f1f5f9" stroke="#0284c7" stroke-width="1.1"/>
-        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#0284c7">a07bf37</text>
+        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#0284c7">89a9a54</text>
         <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#0f172a">D&amp;D-TEXTIL</text>
-        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-11-22</text>
-        <text x="76" y="15" class="sans" font-size="11" fill="#334155">merge(main): integrar WebSockets en tiempo real, ProtectorFue...</text>
+        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-11-29</text>
+        <text x="76" y="15" class="sans" font-size="11" fill="#334155">fix(frontend): quitar QR decorativo no escaneable de Nequi/Br...</text>
       </g>
   <g transform="translate(28, 160)">
         <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#f1f5f9" stroke="#d97706" stroke-width="1.1"/>
