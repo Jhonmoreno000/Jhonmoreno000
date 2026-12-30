@@ -29,10 +29,10 @@
   <text x="28" y="62" class="mono" font-size="9.2" font-weight="800" fill="#64748b" letter-spacing="1.2">01 // ULTIMOS COMMITS VERIFICADOS (GITHUB REST API)</text>
   <g transform="translate(28, 84)">
         <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#00ff88" stroke-width="1.1"/>
-        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#00ff88">37d061e</text>
+        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#00ff88">6daddeb</text>
         <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc">dental-clinic-erp</text>
-        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-12-11</text>
-        <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">release(docs): publish readme preview image and updated miles...</text>
+        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-12-30</text>
+        <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">merge: liberar auditoria de seguridad, optimizacion 97% bundl...</text>
       </g>
   <g transform="translate(28, 122)">
         <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#00e5ff" stroke-width="1.1"/>
@@ -50,24 +50,24 @@
       </g>
   <g transform="translate(28, 198)">
         <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#a855f7" stroke-width="1.1"/>
-        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#a855f7">f88999c</text>
-        <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc">secdev</text>
-        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-11-02</text>
-        <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">fix(gui): restore visual icons, keep empty files genuinely em...</text>
-      </g>
-  <g transform="translate(28, 236)">
-        <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#ff3366" stroke-width="1.1"/>
-        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#ff3366">6e996e0</text>
-        <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc">secdev</text>
-        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-11-02</text>
-        <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">feat(workstation): integrate RAG engine, 1:1 minimap precisio...</text>
-      </g>
-  <g transform="translate(28, 274)">
-        <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#2dd4bf" stroke-width="1.1"/>
-        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#2dd4bf">14d2ea3</text>
+        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#a855f7">14d2ea3</text>
         <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc">proyecto-todo-api</text>
         <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-10-18</text>
         <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">Documentar arquitectura de la API desde cero y redisenar inte...</text>
+      </g>
+  <g transform="translate(28, 236)">
+        <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#ff3366" stroke-width="1.1"/>
+        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#ff3366">ac8bd04</text>
+        <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc">GCP-POS</text>
+        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-09-27</text>
+        <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">Fix formatting and spacing in README.md</text>
+      </g>
+  <g transform="translate(28, 274)">
+        <path d="M 5,-13 L 66,-13 L 61,6 L 0,6 Z" fill="#06121e" stroke="#2dd4bf" stroke-width="1.1"/>
+        <text x="33" y="0" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#2dd4bf">85e4866</text>
+        <text x="76" y="0" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc">NEXUS</text>
+        <text x="582" y="0" text-anchor="end" class="mono" font-size="9" font-weight="700" fill="#64748b">2026-09-09</text>
+        <text x="76" y="15" class="sans" font-size="11" fill="#cbd5e1">feat: Add Global Preloader and Mission Loading States</text>
       </g>
 
   <!-- Animated Linux Terminal Prompt -->
