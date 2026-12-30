@@ -1154,15 +1154,15 @@ export async function generateAllProfileAssets() {
       tags: ["Java 21", "React", "PostgreSQL", "Docker"],
     },
     {
-      id: "aisec",
-      filePrefix: "project-aisec",
-      title: "AI Security Orchestrator",
-      badge: "DevSecOps",
+      id: "dental",
+      filePrefix: "project-dental",
+      title: "Dental Clinic ERP",
+      badge: "Clean Architecture",
       lines: [
-        "Orquestador autónomo de auditoría de seguridad que integra escáneres",
-        "(ZAP, Nuclei, Semgrep, Trivy) con modelos locales.",
+        "Sistema empresarial para gestión clínica odontológica en .NET 10.",
+        "Clean Architecture, PostgreSQL 16, auditoría SHA-256 y Docker.",
       ],
-      tags: ["Python", "FastAPI", "Docker", "Ollama"],
+      tags: ["C#", ".NET 10", "PostgreSQL", "Docker"],
     },
     {
       id: "nexus",
@@ -1174,17 +1174,6 @@ export async function generateAllProfileAssets() {
         "concurrentes y planes EXPLAIN ANALYZE con PostgreSQL en memoria.",
       ],
       tags: ["TypeScript", "Fastify", "React", "PostgreSQL"],
-    },
-    {
-      id: "secdev",
-      filePrefix: "project-secdev",
-      title: "SecDev Station",
-      badge: "Seguridad",
-      lines: [
-        "Aplicación de escritorio enfocada en análisis estático de código",
-        "(SAST) y pruebas con modelos locales en C#.",
-      ],
-      tags: ["C#", "Direct3D", "Qwen 2.5", "SAST"],
     },
     {
       id: "architect",
@@ -1207,6 +1196,17 @@ export async function generateAllProfileAssets() {
         "de stock y gráficas vectoriales.",
       ],
       tags: ["C# 12", ".NET 10", "WinForms"],
+    },
+    {
+      id: "todo",
+      filePrefix: "project-todo",
+      title: "Todo-API REST",
+      badge: "Backend · Docker",
+      lines: [
+        "API RESTful para gestión de tareas con consola web interactiva,",
+        "orquestación multicontenedor con Docker Compose y MongoDB 6.",
+      ],
+      tags: ["Node.js 20", "Express", "MongoDB", "Docker"],
     },
   ];
 

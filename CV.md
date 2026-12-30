@@ -33,16 +33,13 @@ Aprendo construyendo proyectos completos de principio a fin, desde la arquitectu
 - Plataforma e-commerce y panel administrativo real para venta de telas.
 - Backend en **Java 21**, **PostgreSQL**, **Docker**, frontend en **React** e integración de pagos con **Wompi**.
 
-### [AI Security Orchestrator](https://github.com/Jhonmoreno000/ai-security-orchestrator) — DevSecOps
-- Orquestador autónomo de auditoría de seguridad que integra escáneres (**ZAP**, **Nuclei**, **Semgrep**, **Trivy**) con modelos locales (**Ollama**).
-- Construido con **Python**, **FastAPI** y **Docker**.
+### [Dental Clinic ERP](https://github.com/Jhonmoreno000/dental-clinic-erp) — Clean Architecture
+- Sistema empresarial para gestión clínica odontológica en **.NET 10** y **C#**.
+- Implementado con **Clean Architecture**, **PostgreSQL 16**, auditoría `SHA-256` y **Docker**.
 
 ### [Nexus SQL Lab](https://github.com/Jhonmoreno000/NEXUS) — Herramienta Web
 - Laboratorio interactivo para practicar consultas SQL, bloqueos concurrentes y planes `EXPLAIN ANALYZE` con PostgreSQL en memoria.
 - Desarrollado con **TypeScript**, **Fastify**, **React** y **PostgreSQL**.
-
-### [SecDev Station](https://github.com/Jhonmoreno000/secdev) — Seguridad
-- Aplicación de escritorio enfocada en análisis estático de código (**SAST**) y pruebas con modelos locales (**Qwen 2.5**) en **C#** y **Direct3D**.
 
 ### [Architect-TD](https://github.com/Jhonmoreno000/architect-td) — Simulador
 - Simulador interactivo en **Canvas 2D** para practicar defensa perimetral (**WAF**, **Envoy**, **Redis**) contra ataques de red como SYN Flood y SQLi.
@@ -51,6 +48,10 @@ Aprendo construyendo proyectos completos de principio a fin, desde la arquitectu
 ### [GCP POS .NET 10](https://github.com/Jhonmoreno000/GCP-GESTION-DE-PRODUCTOS-) — Escritorio
 - Sistema de punto de venta y control de inventario con alertas de stock y gráficas vectoriales.
 - Construido en **C# 12**, **.NET 10** y **WinForms**.
+
+### [Todo-API REST](https://github.com/Jhonmoreno000/proyecto-todo-api) — Backend · Docker
+- API RESTful para gestión de tareas con consola web interactiva y health check.
+- Construida con **Node.js 20**, **Express**, **MongoDB 6** y orquestación **Docker Compose**.
 
 ---
 
