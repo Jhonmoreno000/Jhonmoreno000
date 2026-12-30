@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 34" width="138" height="34">
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="137" height="33" rx="7" fill="#151e2b" stroke="#263447" stroke-width="1"/>
+  <g transform="translate(13, 9)" fill="none" stroke="#38bdf8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 2.5v11"/><path d="M3 10.5h7a2 2 0 0 0 2-2v-3"/><circle cx="3" cy="2.5" r="1.5"/><circle cx="3" cy="13.5" r="1.5"/><circle cx="12" cy="4" r="1.5"/>
+  </g>
+  <text x="36" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#f0f6fc">Repositorios</text>
+</svg>

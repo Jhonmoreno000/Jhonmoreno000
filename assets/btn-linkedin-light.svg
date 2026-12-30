@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 34" width="114" height="34">
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="113" height="33" rx="7" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+  <g transform="translate(13, 9)" fill="none" stroke="#0284c7" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="1.5" width="13" height="13" rx="2.5"/><path d="M5 7v4.5M5 4.8v.1M7.8 11.5V7m0 1.4c0-1 .8-1.6 1.8-1.6s1.6.7 1.6 1.8v2.9"/>
+  </g>
+  <text x="36" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#0284c7">LinkedIn</text>
+</svg>

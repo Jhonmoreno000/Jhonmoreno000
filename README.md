@@ -1,133 +1,91 @@
 <div align="center">
 
-  <!-- ==================== 00 // 3D WEBGL ARCH LINUX WORKSTATION HERO (DUAL DARK / LIGHT) ==================== -->
+  <!-- ==================== BANNER PRINCIPAL ==================== -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-3d-dark.png?v=5" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-3d-light.png?v=5" />
-    <img src="./assets/hero-3d-dark.png?v=5" width="100%" alt="Jhon Anderson Moreno Posso — Estudiante SENA ADSO, Desarrollo Backend, Arch Linux y Ciberseguridad" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg?v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg?v=6" />
+    <img src="./assets/hero-banner-dark.svg?v=6" width="100%" alt="Jhon Anderson Moreno Posso — Desarrollador de Software en formación (ADSO), Backend y Ciberseguridad" />
   </picture>
 
-  <!-- ==================== LIVE TELEMETRY RIBBON (MEDELLIN TIME + CISA KEV + GITHUB API) ==================== -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-telemetry-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/live-telemetry-light.svg?v=4" />
-    <img src="./assets/live-telemetry-dark.svg?v=4" width="100%" alt="Telemetria en vivo desde GitHub API y feed de seguridad CISA KEV" />
-  </picture>
-
-  <br><br>
-
-  <!-- ==================== NAVEGACION RAPIDA ==================== -->
-  <p>
-    <samp>
-      <a href="https://www.linkedin.com/in/jhon-anderson-moreno-posso-7b0433407/"><kbd>&nbsp;LINKEDIN&nbsp;</kbd></a>
-      &nbsp;&nbsp;
-      <a href="mailto:morenopossojhonanderson313@gmail.com"><kbd>&nbsp;CORREO&nbsp;</kbd></a>
-      &nbsp;&nbsp;
-      <a href="https://github.com/Jhonmoreno000?tab=repositories"><kbd>&nbsp;REPOSITORIOS&nbsp;</kbd></a>
-      &nbsp;&nbsp;
-      <a href="#01--proyectos-en-formacion-y-practica-real"><kbd>&nbsp;PROYECTOS&nbsp;</kbd></a>
-      &nbsp;&nbsp;
-      <a href="#04--laboratorio-interactivo-linux--github-actions"><kbd>&nbsp;LAB INTERACTIVO&nbsp;</kbd></a>
-    </samp>
-  </p>
-
-</div>
-
----
-
-### `01` // Proyectos en Formacion y Practica Real
-
-> **Sobre mi:** Soy estudiante de **Tecnologia en Analisis y Desarrollo de Software (ADSO)** en el **SENA** (Medellin, Colombia). Aprendo construyendo proyectos reales de principio a fin: APIs backend, bases de datos relacionales, contenedores en **Linux / Docker** y practicas de ciberseguridad aplicada.
-
-<div align="center">
-  <p>
-    <a href="https://github.com/Jhonmoreno000/PROYECTO-SENA-TIENDA-TEXTIL-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-textil-dark.svg?v=4" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-textil-light.svg?v=4" /><img src="./assets/bento-textil-dark.svg?v=4" width="49.2%" alt="D&D Textil ERP — Proyecto Formativo SENA ADSO en Java 21, React y PostgreSQL 17" /></picture></a>&nbsp;<a href="https://github.com/Jhonmoreno000/NEXUS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-nexus-dark.svg?v=4" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-nexus-light.svg?v=4" /><img src="./assets/bento-nexus-dark.svg?v=4" width="49.2%" alt="NEXUS SQL Lab — Practica interactiva de SQL y TypeScript" /></picture></a>
-  </p>
-  <p>
-    <a href="https://github.com/Jhonmoreno000/secdev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-secdev-dark.svg?v=4" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-secdev-light.svg?v=4" /><img src="./assets/bento-secdev-dark.svg?v=4" width="49.2%" alt="SECDEV Station — Laboratorio de ciberseguridad y SAST local" /></picture></a>&nbsp;<a href="https://github.com/Jhonmoreno000/architect-td"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-architect-dark.svg?v=4" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-architect-light.svg?v=4" /><img src="./assets/bento-architect-dark.svg?v=4" width="49.2%" alt="ARCHITECT-TD — Simulador de redes y defensa perimetral" /></picture></a>
-  </p>
-  <p>
-    <a href="https://github.com/Jhonmoreno000/GCP-GESTION-DE-PRODUCTOS-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-gcp-dark.svg?v=4" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-gcp-light.svg?v=4" /><img src="./assets/bento-gcp-dark.svg?v=4" width="49.2%" alt="GCP POS — Aplicacion de punto de venta e inventario en C# y .NET 10" /></picture></a>&nbsp;<a href="https://github.com/Jhonmoreno000/proyecto-todo-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-todo-dark.svg?v=4" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-todo-light.svg?v=4" /><img src="./assets/bento-todo-dark.svg?v=4" width="49.2%" alt="Todo-API & Python — API REST con Node, MongoDB, Docker y practicas en Python" /></picture></a>
-  </p>
-</div>
-
-<details>
-  <summary><samp><b>[ + ] MAPA DE TECNOLOGIAS Y DETALLE TECNICO DE MIS PROYECTOS</b></samp></summary>
   <br>
 
-```mermaid
-flowchart LR
-    subgraph LINUX["01 // ENTORNO LINUX & AUTOMATIZACION"]
-        SH["GNU/Linux · Bash<br/>Git & GitHub Actions"]
-        DK["Docker & Docker Compose<br/>Contenedores Multi-Stage"]
-    end
+  <!-- ==================== BOTONES DE ACCIÓN (UNA SOLA FILA) ==================== -->
+  <p>
+    <a href="https://www.linkedin.com/in/jhon-anderson-moreno-posso-7b0433407/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg?v=6" /><img src="./assets/btn-linkedin-dark.svg?v=6" width="114" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;<a href="./CV.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cv-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-cv-light.svg?v=6" /><img src="./assets/btn-cv-dark.svg?v=6" width="170" alt="Hoja de Vida (Web)" /></picture></a>&nbsp;&nbsp;<a href="mailto:morenopossojhonanderson313@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg?v=6" /><img src="./assets/btn-email-dark.svg?v=6" width="102" alt="Correo" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-repos-light.svg?v=6" /><img src="./assets/btn-repos-dark.svg?v=6" width="138" alt="Repositorios" /></picture></a>
+  </p>
 
-    subgraph PROJ["02 // PROYECTOS EN PORTAFOLIO"]
-        JAVA["D&D Textil (SENA)<br/>Java 21 · React · JDBC"]
-        FAST["NEXUS & Todo-API<br/>TypeScript · Fastify · Node 20"]
-        DOTNET["GCP POS & secdev<br/>C# 12 · .NET 10 · Direct3D"]
-    end
+</div>
 
-    subgraph DATA["03 // BASES DE DATOS Y SEGURIDAD"]
-        PG["PostgreSQL 16/17 · MySQL<br/>Integridad & Transacciones"]
-        SEC["Ciberseguridad Practica<br/>SHA-256 · WAF · SAST"]
-    end
+---
 
-    SH --> DK
-    DK --> JAVA
-    DK --> FAST
-    JAVA --> PG
-    FAST --> PG
-    DOTNET --> SEC
-    JAVA --> SEC
-```
+### Sobre mí
 
-| Proyecto | Contexto Real | Tecnologias Aplicadas |
-| :--- | :--- | :--- |
-| **[D&D Textil](https://github.com/Jhonmoreno000/PROYECTO-SENA-TIENDA-TEXTIL-)** | Proyecto formativo principal en el SENA (ADSO): tienda web y panel de gestion. | `Java 21 LTS`, `React 18 + Vite`, `PostgreSQL 17`, `Docker`, validacion `SHA-256` en webhooks Wompi y SSO. |
-| **[NEXUS](https://github.com/Jhonmoreno000/NEXUS)** | Laboratorio personal para estudiar consultas SQL, bloqueos y planes `EXPLAIN`. | `TypeScript 5.3`, `Fastify 4.26`, `React 18`, `Monaco Editor`, `PostgreSQL 16 (pg-mem)`. |
-| **[secdev](https://github.com/Jhonmoreno000/secdev)** | Proyecto experimental para aprender analisis estatico SAST con IA local. | `C#`, `C++`, `Direct3D`, `Qwen 2.5 Coder 7B` en entorno local y deduplicacion `SHA-256`. |
-| **[architect-td](https://github.com/Jhonmoreno000/architect-td)** | Simulador en navegador para practicar conceptos de defensa de redes y capa 7. | `JavaScript ES6+`, `HTML5 Canvas`, `Docker + Nginx`, `56 pruebas unitarias`. |
-| **[GCP POS](https://github.com/Jhonmoreno000/GCP-GESTION-DE-PRODUCTOS-)** | Aplicacion de escritorio para inventario y punto de venta. | `C# 12`, `.NET 10.0`, `WinForms GDI+` con graficas y alertas de stock. |
-| **[Todo-API](https://github.com/Jhonmoreno000/proyecto-todo-api) & [Python](https://github.com/Jhonmoreno000/I-work-in-python)** | Practica de APIs contenerizadas y fundamentos de algoritmos. | `Node.js 20`, `Express`, `MongoDB v6`, `Docker Compose`, `Python 3.12`. |
+Hola, soy **Jhon Moreno**.
 
+Estudio **Análisis y Desarrollo de Software (ADSO)** en el **SENA** en Medellín. Me enfoco en el desarrollo backend, bases de datos relacionales y ciberseguridad (participo en entrenamientos de **WorldSkills** y en el desarrollo de herramientas con **Docker** y **Linux**).
+
+Aprendo construyendo proyectos completos de principio a fin, desde la arquitectura en el servidor hasta el despliegue. Actualmente estoy buscando mi **etapa productiva / prácticas a partir de abril de 2027** para aportar en un equipo de desarrollo o seguridad.
+
+---
+
+### Proyectos destacados
+
+<div align="center">
+  <p>
+    <a href="https://github.com/Jhonmoreno000/PROYECTO-SENA-TIENDA-TEXTIL-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-textil-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-textil-light.svg?v=6" /><img src="./assets/bento-textil-dark.svg?v=6" width="416" alt="D&D Textil ERP — Proyecto SENA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/ai-security-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-aisec-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-aisec-light.svg?v=6" /><img src="./assets/bento-aisec-dark.svg?v=6" width="416" alt="AI Security Orchestrator — DevSecOps" /></picture></a>
+  </p>
+  <p>
+    <a href="https://github.com/Jhonmoreno000/NEXUS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-nexus-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-nexus-light.svg?v=6" /><img src="./assets/bento-nexus-dark.svg?v=6" width="416" alt="Nexus SQL Lab — Herramienta Web" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/secdev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-secdev-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-secdev-light.svg?v=6" /><img src="./assets/bento-secdev-dark.svg?v=6" width="416" alt="SecDev Station — Seguridad" /></picture></a>
+  </p>
+  <p>
+    <a href="https://github.com/Jhonmoreno000/architect-td"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-architect-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-architect-light.svg?v=6" /><img src="./assets/bento-architect-dark.svg?v=6" width="416" alt="Architect-TD — Simulador" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/GCP-GESTION-DE-PRODUCTOS-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bento-gcp-dark.svg?v=6" /><source media="(prefers-color-scheme: light)" srcset="./assets/bento-gcp-light.svg?v=6" /><img src="./assets/bento-gcp-dark.svg?v=6" width="416" alt="GCP POS .NET 10 — Escritorio" /></picture></a>
+  </p>
+</div>
+
+---
+
+### Actividad y lenguajes en GitHub
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/skyline-3d-dark.svg?v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/skyline-3d-light.svg?v=6" />
+    <img src="./assets/skyline-3d-dark.svg?v=6" width="100%" alt="Actividad y lenguajes en GitHub — Skyline 3D y distribución real de lenguajes" />
+  </picture>
+</div>
+
+---
+
+### Actualmente
+- Preparándome en **ciberseguridad** (WorldSkills SENA) y certificaciones de **Oracle Cloud / IA**.
+- Mejorando la arquitectura y despliegue de **D&D Textil**.
+- Disponible para **etapa productiva (SENA ADSO)** a partir de abril de 2027.
+
+---
+
+<details>
+  <summary><b>Commits recientes y trayectoria (SENA ADSO)</b></summary>
+  <br>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/ops-console-dark.svg?v=6" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/ops-console-light.svg?v=6" />
+      <img src="./assets/ops-console-dark.svg?v=6" width="100%" alt="Historial real de commits recientes y trayectoria formativa en SENA ADSO" />
+    </picture>
+  </div>
 </details>
 
----
+<details>
+  <summary><b>Laboratorio interactivo Linux &amp; GitHub Actions</b></summary>
+  <br>
 
-### `02` // Skyline 3D de Contribuciones Reales & Lenguajes en GitHub
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/skyline-3d-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/skyline-3d-light.svg?v=4" />
-    <img src="./assets/skyline-3d-dark.svg?v=4" width="100%" alt="Skyline 3D con contribuciones reales de GitHub y distribucion de lenguajes" />
-  </picture>
-</div>
-
----
-
-### `03` // Commits Recientes & Mi Trayectoria como Estudiante (2024 - 2026)
+> **Automatización en vivo:** Este módulo funciona con [`soc-interactive.yml`](./.github/workflows/soc-interactive.yml). Al enviar un comando mediante un Issue pre-configurado, GitHub Actions ejecuta [`scripts/process_soc_action.mjs`](./scripts/process_soc_action.mjs), actualiza los contadores reales del SVG y registra una firma `SHA-256` en la tabla de visitantes.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ops-console-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ops-console-light.svg?v=4" />
-    <img src="./assets/ops-console-dark.svg?v=4" width="100%" alt="Historial real de commits recientes y linea de tiempo formativa en SENA ADSO" />
-  </picture>
-</div>
-
----
-
-### `04` // Laboratorio Interactivo Linux & GitHub Actions
-
-> **Automatizacion en vivo:** Este modulo funciona con [`soc-interactive.yml`](./.github/workflows/soc-interactive.yml). Si haces clic en cualquier comando, se abre un Issue pre-configurado; al enviarlo, GitHub Actions ejecuta [`scripts/process_soc_action.mjs`](./scripts/process_soc_action.mjs), actualiza los contadores reales del SVG, genera una firma `SHA-256` unica y te registra en la tabla de visitantes.
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ctf-perimeter-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/ctf-perimeter-light.svg?v=4" />
-    <img src="./assets/ctf-perimeter-dark.svg?v=4" width="100%" alt="Laboratorio interactivo Linux y registro de visitantes con GitHub Actions" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ctf-perimeter-dark.svg?v=6" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ctf-perimeter-light.svg?v=6" />
+    <img src="./assets/ctf-perimeter-dark.svg?v=6" width="100%" alt="Laboratorio interactivo Linux y registro de visitantes con GitHub Actions" />
   </picture>
 
   <br><br>
@@ -145,10 +103,6 @@ flowchart LR
   </p>
 </div>
 
-<details>
-  <summary><samp><b>[ + ] REGISTRO DE VISITANTES (ACTUALIZADO AUTOMATICAMENTE POR GITHUB ACTIONS)</b></samp></summary>
-  <br>
-
 <!-- SOC_LEDGER_START -->
 | Operator | Command Vector | Verification Result | SHA-256 Signature | Date (UTC) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -156,13 +110,3 @@ flowchart LR
 <!-- SOC_LEDGER_END -->
 
 </details>
-
----
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-3d-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-3d-light.svg?v=4" />
-    <img src="./assets/footer-3d-dark.svg?v=4" width="100%" alt="Jhon Anderson Moreno Posso — Estudiante SENA ADSO, Linux y Desarrollo de Software" />
-  </picture>
-</div>

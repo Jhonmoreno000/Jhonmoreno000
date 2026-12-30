@@ -351,6 +351,189 @@ function chassisPath(w, h, cut = 20) {
 }
 
 // ============================================================================
+// 0. RECRUITER-FIRST CLEAN ARCHITECTURAL PALETTE (#0d1117 + #38bdf8)
+// ============================================================================
+function getCleanTheme(mode) {
+  if (mode === "light") {
+    return {
+      mode: "light",
+      outerBg: "#ffffff",
+      cardBg1: "#ffffff",
+      cardBg2: "#f8fafc",
+      surface: "#f1f5f9",
+      border: "#d0d7de",
+      borderSubtle: "#e2e8f0",
+      divider: "#e2e8f0",
+      accent: "#0284c7",
+      accentSoft: "#e0f2fe",
+      accentBorder: "#7dd3fc",
+      liveDot: "#059669",
+      textMain: "#0f172a",
+      textBody: "#334155",
+      textMuted: "#64748b",
+      chipBg: "#f1f5f9",
+      chipBorder: "#cbd5e1",
+      chipText: "#0f172a",
+      gridOpacity: "0.07",
+      glowOpacity: "0.09",
+    };
+  }
+  return {
+    mode: "dark",
+    outerBg: "#0d1117",
+    cardBg1: "#111823",
+    cardBg2: "#0d1117",
+    surface: "#161f2c",
+    border: "#222d3d",
+    borderSubtle: "#1b2432",
+    divider: "#1e2938",
+    accent: "#38bdf8",
+    accentSoft: "#112233",
+    accentBorder: "#234a6b",
+    liveDot: "#2dd4bf",
+    textMain: "#f0f6fc",
+    textBody: "#a8b5c6",
+    textMuted: "#7d8b9d",
+    chipBg: "#151e2b",
+    chipBorder: "#263447",
+    chipText: "#e2e8f0",
+    gridOpacity: "0.055",
+    glowOpacity: "0.09",
+  };
+}
+
+// ============================================================================
+// 0B. HERO BANNER SVG (920 x 276) - SCANNABLE IN 3 SECONDS
+// ============================================================================
+function renderHeroBannerSvg(mode) {
+  const t = getCleanTheme(mode);
+  const frameD = "M 16,2 L 904,2 L 918,16 L 918,260 L 904,274 L 16,274 L 2,260 L 2,16 Z";
+
+  const badges = ["Java", "TypeScript", "React", "PostgreSQL", "Docker", "Linux"];
+  let bx = 46;
+  const badgeNodes = badges
+    .map((label) => {
+      const w = Math.round(label.length * 7.6 + 34);
+      const node = `<g transform="translate(${bx}, 204)">
+      <rect x="0" y="0" width="${w}" height="32" rx="6" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>
+      <circle cx="13" cy="16" r="3" fill="${t.accent}"/>
+      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="${t.chipText}">${esc(label)}</text>
+    </g>`;
+      bx += w + 10;
+      return node;
+    })
+    .join("\n    ");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 276" width="920" height="276">
+  <defs>
+    <linearGradient id="heroBg_${mode}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.cardBg1}"/>
+      <stop offset="100%" stop-color="${t.cardBg2}"/>
+    </linearGradient>
+    <radialGradient id="heroGlow_${mode}" cx="85%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="${t.accent}" stop-opacity="${t.glowOpacity}"/>
+      <stop offset="100%" stop-color="${t.accent}" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroDiv_${mode}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${t.border}"/>
+      <stop offset="75%" stop-color="${t.border}" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="${t.border}" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="heroDots_${mode}" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="${t.accent}" fill-opacity="${t.gridOpacity}"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes softPulse { 0%, 100% { opacity: 0.9; transform: scale(1); } 50% { opacity: 0.25; transform: scale(1.6); } }
+      .pulseRing { transform-origin: 51px 147px; animation: softPulse 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="920" height="276" fill="${t.outerBg}"/>
+  <path d="${frameD}" fill="url(#heroBg_${mode})" stroke="${t.border}" stroke-width="1.2"/>
+  <path d="${frameD}" fill="url(#heroDots_${mode})"/>
+  <path d="${frameD}" fill="url(#heroGlow_${mode})"/>
+
+  <!-- Subtle corner registration marks -->
+  <path d="M 886,12 L 908,12 L 908,34" fill="none" stroke="${t.accent}" stroke-opacity="0.45" stroke-width="1.4"/>
+  <path d="M 12,242 L 12,264 L 34,264" fill="none" stroke="${t.accent}" stroke-opacity="0.35" stroke-width="1.4"/>
+
+  <!-- Bespoke right-side geometric isometric architecture motif (zero text clutter) -->
+  <g transform="translate(715, 34)" opacity="0.92">
+    <!-- Base isometric grid diamond -->
+    <polygon points="88,18 164,62 88,106 12,62" fill="${t.surface}" fill-opacity="0.55" stroke="${t.border}" stroke-width="1"/>
+    <line x1="50" y1="40" x2="126" y2="84" stroke="${t.accent}" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="126" y1="40" x2="50" y2="84" stroke="${t.accent}" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Isometric core block 1 (Backend / Data) -->
+    <polygon points="88,28 124,49 88,70 52,49" fill="${t.accentSoft}" stroke="${t.accent}" stroke-opacity="0.55" stroke-width="1.1"/>
+    <polygon points="52,49 88,70 88,104 52,83" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+    <polygon points="88,70 124,49 124,83 88,104" fill="${t.cardBg2}" stroke="${t.border}" stroke-width="1"/>
+
+    <!-- Elevated translucent security plane -->
+    <polygon points="88,8 124,29 88,50 52,29" fill="${t.accent}" fill-opacity="0.12" stroke="${t.accent}" stroke-opacity="0.8" stroke-width="1.2"/>
+    <circle cx="88" cy="29" r="3.2" fill="${t.accent}"/>
+
+    <!-- Vertical architectural connectors & satellite nodes -->
+    <line x1="28" y1="71" x2="28" y2="120" stroke="${t.border}" stroke-width="1"/>
+    <circle cx="28" cy="120" r="2.8" fill="${t.accent}" fill-opacity="0.65"/>
+    <line x1="148" y1="71" x2="148" y2="112" stroke="${t.border}" stroke-width="1"/>
+    <circle cx="148" cy="112" r="2.8" fill="${t.liveDot}" fill-opacity="0.75"/>
+    <line x1="88" y1="104" x2="88" y2="142" stroke="${t.accent}" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="88" cy="145" r="3.5" fill="none" stroke="${t.accent}" stroke-opacity="0.6" stroke-width="1.2"/>
+  </g>
+
+  <!-- Primary Accent Marker -->
+  <rect x="46" y="36" width="44" height="3.5" rx="1.75" fill="${t.accent}"/>
+
+  <!-- Full Name -->
+  <text x="46" y="80" class="sans" font-size="33" font-weight="800" fill="${t.textMain}" letter-spacing="0.4">JHON ANDERSON MORENO POSSO</text>
+
+  <!-- Role Subtitle -->
+  <text x="46" y="115" class="sans" font-size="16.8" font-weight="600" fill="${t.accent}">
+    Desarrollador de Software en formación (ADSO) <tspan fill="${t.textMuted}">·</tspan> Backend <tspan fill="${t.textMuted}">·</tspan> Ciberseguridad
+  </text>
+
+  <!-- Location & Availability -->
+  <circle cx="51" cy="147" r="4" fill="${t.liveDot}" fill-opacity="0.35" class="pulseRing"/>
+  <circle cx="51" cy="147" r="3.5" fill="${t.liveDot}"/>
+  <text x="64" y="151.5" class="sans" font-size="14.2" font-weight="500" fill="${t.textBody}">
+    Medellín, Colombia <tspan fill="${t.textMuted}">·</tspan> Disponible para etapa productiva (<tspan fill="${t.textMain}" font-weight="600">Abril 2027</tspan>)
+  </text>
+
+  <!-- Clean Hairline Divider -->
+  <line x1="46" y1="182" x2="874" y2="182" stroke="url(#heroDiv_${mode})" stroke-width="1"/>
+
+  <!-- Clean Tech Stack Badges -->
+  ${badgeNodes}
+</svg>
+`;
+}
+
+// ============================================================================
+// 0C. SINGLE-ROW ACTION BUTTON SVGS (LINKEDIN · CV · CORREO · REPOSITORIOS)
+// ============================================================================
+function renderActionButtonSvg(mode, { label, width, iconPath, highlight = false }) {
+  const t = getCleanTheme(mode);
+  const bg = highlight ? t.accentSoft : t.chipBg;
+  const stroke = highlight ? t.accentBorder : t.chipBorder;
+  const fg = highlight ? t.accent : t.textMain;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 34" width="${width}" height="34">
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="33" rx="7" fill="${bg}" stroke="${stroke}" stroke-width="1"/>
+  <g transform="translate(13, 9)" fill="none" stroke="${t.accent}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    ${iconPath}
+  </g>
+  <text x="36" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="${fg}">${esc(label)}</text>
+</svg>
+`;
+}
+
+// ============================================================================
 // 1. LIVE CONTEXT-AWARE SOC TELEMETRY RIBBON (1100 x 124)
 // ============================================================================
 function renderLiveTelemetrySvg(mode, { langTotals, ownRepos, commits, contribs, kev, medellin }) {
@@ -438,82 +621,74 @@ function renderLiveTelemetrySvg(mode, { langTotals, ownRepos, commits, contribs,
 }
 
 // ============================================================================
-// 2. SIX CLEAN INDUSTRIAL PRECISION BENTO CARDS (540 x 214, NO CLIPART ICONS)
+// 2. SIX BESPOKE ARCHITECTURAL PROJECT CARDS (536 x 204, MOBILE-LEGIBLE)
 // ============================================================================
 function renderBentoCardSvg(mode, spec) {
-  const t = getTheme(mode);
-  const accent = t[spec.accentKey];
-  const pathD = chassisPath(540, 214, 18);
+  const t = getCleanTheme(mode);
+  const frameD = "M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z";
 
   let tagX = 0;
   const tagNodes = spec.tags
-    .map((label, idx) => {
-      const w = Math.max(label.length * 7.2 + 22, 82);
-      const tc = idx === 0 ? accent : idx === 1 ? t.cyan : idx === 2 ? t.emerald : t.amber;
+    .map((label) => {
+      const w = Math.max(Math.round(label.length * 7.2 + 28), 64);
       const g = `<g transform="translate(${tagX}, 0)">
-        <path d="M 6,0 L ${w},0 L ${w - 6},22 L 0,22 Z" fill="${t.tagBg}" stroke="${tc}" stroke-opacity="0.72" stroke-width="1"/>
-        <text x="${w / 2}" y="14.5" text-anchor="middle" fill="${t.textMain}">${esc(label)}</text>
+        <rect x="0" y="0" width="${w}" height="28" rx="5" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>
+        <circle cx="11" cy="14" r="2.5" fill="${t.accent}"/>
+        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="${t.chipText}">${esc(label)}</text>
       </g>`;
       tagX += w + 8;
       return g;
     })
     .join("\n    ");
 
-  const badgeW = Math.max(spec.badge.length * 6.5 + 22, 132);
-  const badgeX = 516 - badgeW;
+  const badgeW = Math.max(Math.round(spec.badge.length * 6.8 + 22), 88);
+  const badgeX = 512 - badgeW;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 214" width="100%" height="214">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 204" width="536" height="204">
   <defs>
     <linearGradient id="bgB_${spec.id}_${mode}" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="${t.bg1}"/>
-      <stop offset="100%" stop-color="${t.bg2}"/>
+      <stop offset="0%" stop-color="${t.cardBg1}"/>
+      <stop offset="100%" stop-color="${t.cardBg2}"/>
     </linearGradient>
+    <radialGradient id="glowB_${spec.id}_${mode}" cx="90%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="${t.accent}" stop-opacity="${t.glowOpacity}"/>
+      <stop offset="100%" stop-color="${t.accent}" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="dotsB_${spec.id}_${mode}" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="${accent}" fill-opacity="0.12"/>
+      <circle cx="2" cy="2" r="0.8" fill="${t.accent}" fill-opacity="${t.gridOpacity}"/>
     </pattern>
     <style>
-      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-      @keyframes railB { to { stroke-dashoffset: -26; } }
-      .rail { stroke-dasharray: 8 5; animation: railB 1.8s linear infinite; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     </style>
   </defs>
 
-  <rect width="540" height="214" fill="${t.outerBg}"/>
-  <path d="${pathD}" fill="url(#bgB_${spec.id}_${mode})" stroke="${t.border}" stroke-width="1.5"/>
-  <path d="${pathD}" fill="url(#dotsB_${spec.id}_${mode})"/>
-  <path d="${pathD}" fill="none" stroke="${accent}" stroke-width="1.4" stroke-opacity="0.62" class="rail"/>
-  <rect x="22" y="5" width="96" height="3" fill="${accent}"/>
+  <rect width="536" height="204" fill="${t.outerBg}"/>
+  <path d="${frameD}" fill="url(#bgB_${spec.id}_${mode})" stroke="${t.border}" stroke-width="1.2"/>
+  <path d="${frameD}" fill="url(#dotsB_${spec.id}_${mode})"/>
+  <path d="${frameD}" fill="url(#glowB_${spec.id}_${mode})"/>
 
-  <!-- Module Code & Top-Right Stack Badge -->
-  <text x="24" y="30" class="mono" font-size="9" font-weight="800" fill="${accent}" letter-spacing="1.6">${esc(spec.code)}</text>
-  <g transform="translate(${badgeX.toFixed(0)}, 18)">
-    <rect x="0" y="0" width="${badgeW.toFixed(0)}" height="20" fill="${t.panelBg}" stroke="${t.border}" stroke-width="1"/>
-    <rect x="0" y="0" width="3" height="20" fill="${accent}"/>
-    <text x="${(badgeW / 2 + 1.5).toFixed(1)}" y="13.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="800" fill="${accent}" letter-spacing="0.6">${esc(spec.badge)}</text>
+  <!-- Precision architectural registration marks -->
+  <rect x="24" y="2" width="48" height="2.5" fill="${t.accent}"/>
+  <path d="M 506,194 L 526,194 L 526,174" fill="none" stroke="${t.accent}" stroke-opacity="0.32" stroke-width="1.2"/>
+
+  <!-- Header: Large Project Title & Clean Short Right Label -->
+  <text x="24" y="38" class="sans" font-size="19.5" font-weight="700" fill="${t.textMain}" letter-spacing="-0.2">${esc(spec.title)}</text>
+  <g transform="translate(${badgeX}, 19)">
+    <rect x="0" y="0" width="${badgeW}" height="24" rx="5" fill="${t.accentSoft}" stroke="${t.accentBorder}" stroke-width="1"/>
+    <text x="${(badgeW / 2).toFixed(1)}" y="16" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="${t.accent}">${esc(spec.badge)}</text>
   </g>
 
-  <!-- Crisp Extruded Title -->
-  <text x="25.5" y="60.5" class="mono" font-size="20.5" font-weight="900" fill="${accent}" fill-opacity="0.25" letter-spacing="1.4">${esc(spec.title)}</text>
-  <text x="24" y="59" class="mono" font-size="20.5" font-weight="900" fill="${t.textMain}" letter-spacing="1.4">${esc(spec.title)}</text>
+  <line x1="24" y1="56" x2="512" y2="56" stroke="${t.divider}" stroke-width="1"/>
 
-  <!-- Full-Width Clean Architectural Summary (2 crisp lines, zero clutter) -->
-  <g class="sans" font-size="12" fill="${t.textBody}">
-    <text x="24" y="88">${esc(spec.lines[0])}</text>
-    <text x="24" y="108">${esc(spec.lines[1])}</text>
+  <!-- Clean 2-Line Description -->
+  <g class="sans" font-size="13" fill="${t.textBody}">
+    <text x="24" y="84">${esc(spec.lines[0])}</text>
+    <text x="24" y="106">${esc(spec.lines[1])}</text>
   </g>
 
-  <!-- Angled Parallelogram Tech Tags -->
-  <g transform="translate(24, 130)" class="mono" font-size="9" font-weight="800">
+  <!-- 3-4 Clean Technology Chips -->
+  <g transform="translate(24, 146)">
     ${tagNodes}
-  </g>
-
-  <!-- Live GitHub API Metadata Footer -->
-  <line x1="24" y1="168" x2="516" y2="168" stroke="${t.divider}" stroke-width="1"/>
-  <g transform="translate(24, 190)" class="mono" font-size="9.4" font-weight="700" letter-spacing="0.6">
-    <rect x="0" y="-8.5" width="7" height="7" fill="${accent}"/>
-    <text x="14" y="-1.5" fill="${t.textMuted}">${esc(spec.meta)}</text>
-    <text x="492" y="-1.5" text-anchor="end" fill="${accent}">${esc(spec.cta)} &gt;&gt;</text>
   </g>
 </svg>
 `;
@@ -966,108 +1141,119 @@ export async function generateAllProfileAssets() {
   const state = loadSocState();
   const medellin = getMedellinShift();
 
-  const meta = (repoName, defKb, defDt, defSha) => {
-    const info = gh.repoMap[repoName] || {};
-    const kb = info.size_kb || defKb;
-    const dt = info.pushed_at || defDt;
-    const sha = info.latest_sha || defSha;
-    return `${kb.toLocaleString("en-US")} KB · #${sha} · ${dt}`;
-  };
-
   const bentoSpecs = [
     {
       id: "textil",
       filePrefix: "bento-textil",
-      code: "01 // PROYECTO FORMATIVO SENA ADSO",
-      title: "D&D TEXTIL ERP",
-      badge: "JAVA 21 · PG 17",
-      accentKey: "amber",
+      title: "D&D Textil ERP",
+      badge: "Proyecto SENA",
       lines: [
-        "Proyecto principal del SENA: tienda web y panel de administracion con React,",
-        "backend Java 21, PostgreSQL 17, Docker y validacion SHA-256 en pagos Wompi.",
+        "Plataforma e-commerce y panel administrativo real para venta de telas.",
+        "Backend en Java 21, PostgreSQL, Docker e integración de pagos con Wompi.",
       ],
-      tags: ["JAVA 21", "POSTGRES 17", "REACT 18", "DOCKER"],
-      meta: meta("PROYECTO-SENA-TIENDA-TEXTIL-", 56520, "2026-11-08", "910d42f"),
-      cta: "VER REPO",
+      tags: ["Java 21", "React", "PostgreSQL", "Docker"],
+    },
+    {
+      id: "aisec",
+      filePrefix: "bento-aisec",
+      title: "AI Security Orchestrator",
+      badge: "DevSecOps",
+      lines: [
+        "Orquestador autónomo de auditoría de seguridad que integra escáneres",
+        "(ZAP, Nuclei, Semgrep, Trivy) con modelos locales.",
+      ],
+      tags: ["Python", "FastAPI", "Docker", "Ollama"],
     },
     {
       id: "nexus",
       filePrefix: "bento-nexus",
-      code: "02 // LABORATORIO SQL & CONCURRENCIA",
-      title: "NEXUS SQL LAB",
-      badge: "TS 5.3 · PG-MEM",
-      accentKey: "cyan",
+      title: "Nexus SQL Lab",
+      badge: "Herramienta Web",
       lines: [
-        "Proyecto personal para practicar consultas SQL, bloqueos concurrentes y planes",
-        "EXPLAIN ANALYZE usando Monaco Editor, Fastify 4 y PostgreSQL 16 en memoria.",
+        "Laboratorio interactivo para practicar consultas SQL, bloqueos",
+        "concurrentes y planes EXPLAIN ANALYZE con PostgreSQL en memoria.",
       ],
-      tags: ["TYPESCRIPT", "FASTIFY 4", "REACT 18", "PG-MEM 16"],
-      meta: meta("NEXUS", 1366, "2026-09-09", "85e4866"),
-      cta: "VER REPO",
+      tags: ["TypeScript", "Fastify", "React", "PostgreSQL"],
     },
     {
       id: "secdev",
       filePrefix: "bento-secdev",
-      code: "03 // LAB DE SEGURIDAD & IA LOCAL",
-      title: "SECDEV STATION",
-      badge: "C# · QWEN 7B",
-      accentKey: "violet",
+      title: "SecDev Station",
+      badge: "Seguridad",
       lines: [
-        "Proyecto experimental de escritorio en C# y Direct3D enfocado en aprender",
-        "analisis estatico de codigo (SAST) con modelos locales (Qwen 2.5 Coder 7B).",
+        "Aplicación de escritorio enfocada en análisis estático de código",
+        "(SAST) y pruebas con modelos locales en C#.",
       ],
-      tags: ["C# / C++", "DIRECT3D", "QWEN 7B", "SAST LAB"],
-      meta: meta("secdev", 238, "2026-11-02", "f88999c"),
-      cta: "VER REPO",
+      tags: ["C#", "Direct3D", "Qwen 2.5", "SAST"],
     },
     {
       id: "architect",
       filePrefix: "bento-architect",
-      code: "04 // SIMULADOR DE REDES Y DEFENSA",
-      title: "ARCHITECT-TD",
-      badge: "56 TESTS · DOCKER",
-      accentKey: "emerald",
+      title: "Architect-TD",
+      badge: "Simulador",
       lines: [
-        "Simulador interactivo en HTML5 Canvas para estudiar defensa perimetral (WAF,",
-        "Envoy, Redis, mitigacion de SYN Flood y SQLi) con 56 pruebas unitarias.",
+        "Simulador interactivo en Canvas para practicar defensa perimetral",
+        "(WAF, Envoy, Redis) contra ataques de red como SYN Flood y SQLi.",
       ],
-      tags: ["56 TESTS", "WAF / ENVOY", "CANVAS 2D", "DOCKER"],
-      meta: meta("architect-td", 273, "2026-09-06", "d06cf84"),
-      cta: "VER REPO",
+      tags: ["TypeScript", "Canvas 2D", "Redis", "Docker"],
     },
     {
       id: "gcp",
       filePrefix: "bento-gcp",
-      code: "05 // APLICACION DE ESCRITORIO .NET",
       title: "GCP POS .NET 10",
-      badge: "C# 12 · .NET 10",
-      accentKey: "crimson",
+      badge: "Escritorio",
       lines: [
-        "Aplicacion de punto de venta y gestion de productos creada en C# 12 sobre",
-        ".NET 10 con graficas vectoriales GDI+, control de inventario y alertas de stock.",
+        "Sistema de punto de venta y control de inventario con alertas",
+        "de stock y gráficas vectoriales.",
       ],
-      tags: ["C# 12", ".NET 10.0", "WINFORMS", "GDI+"],
-      meta: meta("GCP-GESTION-DE-PRODUCTOS-", 55, "2026-09-27", "21d640c"),
-      cta: "VER REPO",
+      tags: ["C# 12", ".NET 10", "WinForms"],
+    },
+  ];
+
+  const actionButtons = [
+    {
+      filePrefix: "btn-linkedin",
+      label: "LinkedIn",
+      width: 114,
+      highlight: true,
+      iconPath: `<rect x="1.5" y="1.5" width="13" height="13" rx="2.5"/><path d="M5 7v4.5M5 4.8v.1M7.8 11.5V7m0 1.4c0-1 .8-1.6 1.8-1.6s1.6.7 1.6 1.8v2.9"/>`,
     },
     {
-      id: "todo",
-      filePrefix: "bento-todo",
-      code: "06 // API REST DOCKER & PYTHON",
-      title: "TODO-API & PY",
-      badge: "NODE 20 · PY 3.12",
-      accentKey: "teal",
-      lines: [
-        "API RESTful en Node.js 20, Express y MongoDB v6 orquestada con Docker Compose",
-        "Multi-Stage, junto a mi repositorio de practicas y algoritmos en Python 3.12.",
-      ],
-      tags: ["NODE.JS 20", "MONGODB", "DOCKER", "PYTHON 3"],
-      meta: meta("proyecto-todo-api", 48, "2026-10-18", "14d2ea3"),
-      cta: "VER REPO",
+      filePrefix: "btn-cv",
+      label: "Hoja de Vida (Web)",
+      width: 170,
+      highlight: false,
+      iconPath: `<path d="M9.5 1.5H4a1.5 1.5 0 0 0-1.5 1.5v10A1.5 1.5 0 0 0 4 14.5h8a1.5 1.5 0 0 0 1.5-1.5V5.5Z"/><polyline points="9.5 1.5 9.5 5.5 13.5 5.5"/><line x1="5.5" y1="9" x2="10.5" y2="9"/><line x1="5.5" y1="11.5" x2="9" y2="11.5"/>`,
+    },
+    {
+      filePrefix: "btn-email",
+      label: "Correo",
+      width: 102,
+      highlight: false,
+      iconPath: `<rect x="1.5" y="3" width="13" height="10" rx="1.5"/><path d="m2 4 6 4.5L14 4"/>`,
+    },
+    {
+      filePrefix: "btn-repos",
+      label: "Repositorios",
+      width: 138,
+      highlight: false,
+      iconPath: `<path d="M3 2.5v11"/><path d="M3 10.5h7a2 2 0 0 0 2-2v-3"/><circle cx="3" cy="2.5" r="1.5"/><circle cx="3" cy="13.5" r="1.5"/><circle cx="12" cy="4" r="1.5"/>`,
     },
   ];
 
   for (const mode of ["dark", "light"]) {
+    fs.writeFileSync(
+      path.join(ASSETS_DIR, `hero-banner-${mode}.svg`),
+      renderHeroBannerSvg(mode),
+      "utf-8"
+    );
+    for (const btn of actionButtons) {
+      fs.writeFileSync(
+        path.join(ASSETS_DIR, `${btn.filePrefix}-${mode}.svg`),
+        renderActionButtonSvg(mode, btn),
+        "utf-8"
+      );
+    }
     fs.writeFileSync(
       path.join(ASSETS_DIR, `live-telemetry-${mode}.svg`),
       renderLiveTelemetrySvg(mode, { ...gh, contribs, kev, medellin }),
