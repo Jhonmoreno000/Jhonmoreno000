@@ -1144,7 +1144,7 @@ export async function generateAllProfileAssets() {
   const bentoSpecs = [
     {
       id: "textil",
-      filePrefix: "bento-textil",
+      filePrefix: "project-textil",
       title: "D&D Textil ERP",
       badge: "Proyecto SENA",
       lines: [
@@ -1155,7 +1155,7 @@ export async function generateAllProfileAssets() {
     },
     {
       id: "aisec",
-      filePrefix: "bento-aisec",
+      filePrefix: "project-aisec",
       title: "AI Security Orchestrator",
       badge: "DevSecOps",
       lines: [
@@ -1166,7 +1166,7 @@ export async function generateAllProfileAssets() {
     },
     {
       id: "nexus",
-      filePrefix: "bento-nexus",
+      filePrefix: "project-nexus",
       title: "Nexus SQL Lab",
       badge: "Herramienta Web",
       lines: [
@@ -1177,7 +1177,7 @@ export async function generateAllProfileAssets() {
     },
     {
       id: "secdev",
-      filePrefix: "bento-secdev",
+      filePrefix: "project-secdev",
       title: "SecDev Station",
       badge: "Seguridad",
       lines: [
@@ -1188,7 +1188,7 @@ export async function generateAllProfileAssets() {
     },
     {
       id: "architect",
-      filePrefix: "bento-architect",
+      filePrefix: "project-architect",
       title: "Architect-TD",
       badge: "Simulador",
       lines: [
@@ -1199,7 +1199,7 @@ export async function generateAllProfileAssets() {
     },
     {
       id: "gcp",
-      filePrefix: "bento-gcp",
+      filePrefix: "project-gcp",
       title: "GCP POS .NET 10",
       badge: "Escritorio",
       lines: [
