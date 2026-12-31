@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 282" width="1100" height="282">
+  <defs>
+    <style>
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+</style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1099" height="281" fill="#EEECE6" stroke="#D4D0C8" stroke-width="1"/>
+  <rect x="0" y="0" width="84" height="2" fill="#E11D48"/>
+
+  <!-- Header bar -->
+  <line x1="0" y1="44" x2="1100" y2="44" stroke="#D4D0C8" stroke-width="1"/>
+  <rect x="28" y="19" width="7" height="7" fill="#E11D48"/>
+  <text x="44" y="26" class="mono" font-size="10" font-weight="600" fill="#0A0A0A" letter-spacing="1.4">04 // CERTIFICACIONES VERIFICADAS &amp; RENDIMIENTO COMPETITIVO</text>
+
+  <!-- Brutalist verification stamp -->
+  <g transform="translate(866, 11) rotate(-1)">
+    <rect x="0" y="0" width="204" height="22" fill="#FCE7EC" stroke="#E11D48" stroke-width="1"/>
+    <text x="102" y="14.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#E11D48" letter-spacing="1.1">VERIFICADO // FICHA 3237270</text>
+  </g>
+
+  <g stroke="#A19D95" stroke-width="1" opacity="0.9">
+    <line x1="8" y1="12" x2="16" y2="12"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="1084" y1="12" x2="1092" y2="12"/><line x1="1088" y1="8" x2="1088" y2="16"/><line x1="8" y1="270" x2="16" y2="270"/><line x1="12" y1="266" x2="12" y2="274"/><line x1="1084" y1="270" x2="1092" y2="270"/><line x1="1088" y1="266" x2="1088" y2="274"/>
+  </g>
+
+  <!-- Subtle monumental hollow index -->
+  <text x="1076" y="160" text-anchor="end" class="display" font-size="96" font-weight="700" fill="none" stroke="#D4D0C8" stroke-width="1.2" opacity="0.4" letter-spacing="-3">04</text>
+
+  <!-- Row 1: 3 equal certificate cells (y=44..174) -->
+  <line x1="366" y1="44" x2="366" y2="174" stroke="#D4D0C8" stroke-width="1"/>
+  <line x1="733" y1="44" x2="733" y2="174" stroke="#D4D0C8" stroke-width="1"/>
+  <line x1="0" y1="174" x2="1100" y2="174" stroke="#D4D0C8" stroke-width="1"/>
+
+  <!-- Cert 1 -->
+  <g transform="translate(28, 62)">
+    <rect x="0" y="0" width="82" height="19" fill="#FCE7EC" stroke="#E11D48" stroke-width="1"/>
+    <text x="41" y="12.5" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#E11D48" letter-spacing="1">EXPEDIDO</text>
+    <text x="310" y="13" text-anchor="end" class="mono" font-size="8.5" fill="#78716C">21 SEP 2026</text>
+    <text x="0" y="45" class="display" font-size="18" font-weight="700" fill="#0A0A0A">Networking Basics</text>
+    <text x="0" y="65" class="sans" font-size="11.5" fill="#44403C">Cisco Networking Academy / SENA</text>
+    <text x="0" y="90" class="mono" font-size="8.8" fill="#78716C">ID: d6580de7-e580-4a58-b621-9cdd5edea1c6</text>
+  </g>
+
+  <!-- Cert 2 -->
+  <g transform="translate(394, 62)">
+    <rect x="0" y="0" width="82" height="19" fill="#FCE7EC" stroke="#E11D48" stroke-width="1"/>
+    <text x="41" y="12.5" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#E11D48" letter-spacing="1">EXPEDIDO</text>
+    <text x="310" y="13" text-anchor="end" class="mono" font-size="8.5" fill="#78716C">21 SEP 2026</text>
+    <text x="0" y="45" class="display" font-size="18" font-weight="700" fill="#0A0A0A">Computer Hardware Basics</text>
+    <text x="0" y="65" class="sans" font-size="11.5" fill="#44403C">Cisco Networking Academy / SENA</text>
+    <text x="0" y="90" class="mono" font-size="8.8" fill="#78716C">ID: 0783ee5c-d03b-456b-9bfc-566a8d8aaf40</text>
+  </g>
+
+  <!-- Cert 3 -->
+  <g transform="translate(761, 62)">
+    <rect x="0" y="0" width="144" height="19" fill="#E5E2DB" stroke="#A19D95" stroke-width="1"/>
+    <text x="72" y="12.5" text-anchor="middle" class="mono" font-size="8" font-weight="600" fill="#44403C" letter-spacing="0.8">EN CURSO · APROBADO</text>
+    <text x="0" y="45" class="display" font-size="17.5" font-weight="700" fill="#0A0A0A">Oracle Skill Dev + POO SENA</text>
+    <text x="0" y="65" class="sans" font-size="11.5" fill="#44403C">OCI Foundations / AI / Architect</text>
+    <text x="0" y="90" class="mono" font-size="8.8" fill="#78716C">POO ADSO (3237270) · Marketing Digital</text>
+  </g>
+
+  <!-- Row 2: 2 equal achievement columns (y=174..282) -->
+  <line x1="550" y1="174" x2="550" y2="282" stroke="#D4D0C8" stroke-width="1"/>
+
+  <!-- Achievement 1 -->
+  <g transform="translate(28, 198)">
+    <rect x="-28" y="-24" width="2" height="108" fill="#E11D48"/>
+    <text x="0" y="4" class="mono" font-size="9.5" font-weight="700" fill="#E11D48" letter-spacing="1.2">[01] WORLDSKILLS SENA · CIBERSEGURIDAD</text>
+    <text x="0" y="29" class="sans" font-size="12" fill="#44403C">Semillero de alto rendimiento — hardening Linux/Windows Server,</text>
+    <text x="0" y="48" class="sans" font-size="12" fill="#44403C">auditoría de vulnerabilidades y políticas de redes seguras.</text>
+    <text x="0" y="69" class="mono" font-size="8.5" fill="#78716C" letter-spacing="0.8">HARDENING · AUDITORÍA · REDES SEGURAS</text>
+  </g>
+
+  <!-- Achievement 2 -->
+  <g transform="translate(578, 198)">
+    <text x="0" y="4" class="mono" font-size="9.5" font-weight="700" fill="#E11D48" letter-spacing="1.2">[02] HACKATHON FULL STACK SENA · MEDELLÍN</text>
+    <text x="0" y="29" class="sans" font-size="12" fill="#44403C">Prototipo funcional contra reloj para movilidad sostenible</text>
+    <text x="0" y="48" class="sans" font-size="12" fill="#44403C">en Medellín bajo alta presión y trabajo multidisciplinar.</text>
+    <text x="0" y="69" class="mono" font-size="8.5" fill="#78716C" letter-spacing="0.8">PROTOTIPO FULL STACK · MOVILIDAD · ALTA PRESIÓN</text>
+  </g>
+</svg>

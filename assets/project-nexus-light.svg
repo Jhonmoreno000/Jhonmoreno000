@@ -1,66 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 204" width="536" height="204">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 226" width="536" height="226">
   <defs>
-    <linearGradient id="bgB_nexus_light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
-    </linearGradient>
-    <radialGradient id="glowB_nexus_light" cx="90%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dotsB_nexus_light" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#0284c7" fill-opacity="0.07"/>
-    </pattern>
     <style>
-      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    </style>
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+</style>
   </defs>
 
-  <rect width="536" height="204" fill="#ffffff"/>
-  <path d="M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z" fill="url(#bgB_nexus_light)" stroke="#d0d7de" stroke-width="1.2"/>
-  <path d="M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z" fill="url(#dotsB_nexus_light)"/>
-  <path d="M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z" fill="url(#glowB_nexus_light)"/>
+  <rect x="0.5" y="0.5" width="535" height="225" fill="#EEECE6" stroke="#D4D0C8" stroke-width="1"/>
+  <rect x="0" y="0" width="48" height="2" fill="#E11D48"/>
 
-  <!-- Precision architectural registration marks -->
-  <rect x="24" y="2" width="48" height="2.5" fill="#0284c7"/>
-  <path d="M 506,194 L 526,194 L 526,174" fill="none" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.2"/>
-
-  <!-- Header: Large Project Title & Clean Short Right Label -->
-  <text x="24" y="38" class="sans" font-size="19.5" font-weight="700" fill="#0f172a" letter-spacing="-0.2">Nexus SQL Lab</text>
-  <g transform="translate(388, 19)">
-    <rect x="0" y="0" width="124" height="24" rx="5" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
-    <text x="62.0" y="16" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0284c7">Herramienta Web</text>
+  <!-- Bottom-right crosshair -->
+  <g stroke="#A19D95" stroke-width="1">
+    <line x1="517" y1="214" x2="527" y2="214"/>
+    <line x1="522" y1="209" x2="522" y2="219"/>
   </g>
 
-  <line x1="24" y1="56" x2="512" y2="56" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle monumental hollow card index -->
+  <text x="514" y="128" text-anchor="end" class="display" font-size="84" font-weight="700" fill="none" stroke="#D4D0C8" stroke-width="1.2" opacity="0.55" letter-spacing="-3">03</text>
 
-  <!-- Clean 2-Line Description -->
-  <g class="sans" font-size="13" fill="#334155">
-    <text x="24" y="84">Laboratorio interactivo para practicar consultas SQL, bloqueos</text>
-    <text x="24" y="106">concurrentes y planes EXPLAIN ANALYZE con PostgreSQL en memoria.</text>
-  </g>
+  <!-- Card top bar -->
+  <text x="22" y="30" class="mono" font-size="9.5" font-weight="600" fill="#E11D48" letter-spacing="1.2">[03]<tspan fill="#78716C">  ·  TYPESCRIPT · POSTGRESQL</tspan></text>
+  <rect x="418" y="15" width="96" height="22" fill="#E5E2DB" stroke="#A19D95" stroke-width="1"/>
+  <text x="466.0" y="29.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#44403C" letter-spacing="0.8">REPO PÚBLICO</text>
+  <line x1="22" y1="47" x2="514" y2="47" stroke="#D4D0C8" stroke-width="1"/>
 
-  <!-- 3-4 Clean Technology Chips -->
-  <g transform="translate(24, 146)">
-    <g transform="translate(0, 0)">
-        <rect x="0" y="0" width="100" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#0284c7"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#0f172a">TypeScript</text>
-      </g>
-    <g transform="translate(108, 0)">
-        <rect x="0" y="0" width="78" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#0284c7"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#0f172a">Fastify</text>
-      </g>
-    <g transform="translate(194, 0)">
-        <rect x="0" y="0" width="64" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#0284c7"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#0f172a">React</text>
-      </g>
-    <g transform="translate(266, 0)">
-        <rect x="0" y="0" width="100" height="28" rx="5" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#0284c7"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#0f172a">PostgreSQL</text>
-      </g>
-  </g>
+  <!-- Title & Subtitle -->
+  <text x="22" y="81" class="display" font-size="19.5" font-weight="700" fill="#0A0A0A" letter-spacing="-0.4">NEXUS — SQL Simulator</text>
+  <text x="22" y="101" class="mono" font-size="9.8" font-weight="500" fill="#78716C" letter-spacing="0.5">LABORATORIO INTERACTIVO DE INCIDENTES SQL</text>
+
+  <!-- Clean 2-line description -->
+  <text x="22" y="129" class="sans" font-size="12.5" fill="#44403C">Simulador de incidentes reales de producción: bloqueos,</text>
+  <text x="22" y="148" class="sans" font-size="12.5" fill="#44403C">planes EXPLAIN ANALYZE con Fastify, React 18 y PG 16.</text>
+
+  <!-- Bottom divider + stack chips + CTA -->
+  <line x1="22" y1="168" x2="514" y2="168" stroke="#D4D0C8" stroke-width="1"/>
+  <g transform="translate(22, 182)">
+      <rect x="0" y="0" width="78" height="24" fill="#E5E2DB" stroke="#D4D0C8" stroke-width="1"/>
+      <text x="39.0" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#44403C">TypeScript</text>
+    </g>
+  <g transform="translate(106, 182)">
+      <rect x="0" y="0" width="59" height="24" fill="#E5E2DB" stroke="#D4D0C8" stroke-width="1"/>
+      <text x="29.5" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#44403C">Fastify</text>
+    </g>
+  <g transform="translate(171, 182)">
+      <rect x="0" y="0" width="66" height="24" fill="#E5E2DB" stroke="#D4D0C8" stroke-width="1"/>
+      <text x="33.0" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#44403C">React 18</text>
+    </g>
+  <g transform="translate(243, 182)">
+      <rect x="0" y="0" width="78" height="24" fill="#E5E2DB" stroke="#D4D0C8" stroke-width="1"/>
+      <text x="39.0" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#44403C">PostgreSQL</text>
+    </g>
+  <text x="514" y="198" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#E11D48" letter-spacing="1">VER REPO ↗</text>
 </svg>

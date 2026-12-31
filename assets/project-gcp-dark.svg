@@ -1,61 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 204" width="536" height="204">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 226" width="536" height="226">
   <defs>
-    <linearGradient id="bgB_gcp_dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#111823"/>
-      <stop offset="100%" stop-color="#0d1117"/>
-    </linearGradient>
-    <radialGradient id="glowB_gcp_dark" cx="90%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dotsB_gcp_dark" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#38bdf8" fill-opacity="0.055"/>
-    </pattern>
     <style>
-      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    </style>
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+</style>
   </defs>
 
-  <rect width="536" height="204" fill="#0d1117"/>
-  <path d="M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z" fill="url(#bgB_gcp_dark)" stroke="#222d3d" stroke-width="1.2"/>
-  <path d="M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z" fill="url(#dotsB_gcp_dark)"/>
-  <path d="M 14,2 L 522,2 L 534,14 L 534,190 L 522,202 L 14,202 L 2,190 L 2,14 Z" fill="url(#glowB_gcp_dark)"/>
+  <rect x="0.5" y="0.5" width="535" height="225" fill="#101010" stroke="#222222" stroke-width="1"/>
+  <rect x="0" y="0" width="48" height="2" fill="#E11D48"/>
 
-  <!-- Precision architectural registration marks -->
-  <rect x="24" y="2" width="48" height="2.5" fill="#38bdf8"/>
-  <path d="M 506,194 L 526,194 L 526,174" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2"/>
-
-  <!-- Header: Large Project Title & Clean Short Right Label -->
-  <text x="24" y="38" class="sans" font-size="19.5" font-weight="700" fill="#f0f6fc" letter-spacing="-0.2">GCP POS .NET 10</text>
-  <g transform="translate(422, 19)">
-    <rect x="0" y="0" width="90" height="24" rx="5" fill="#112233" stroke="#234a6b" stroke-width="1"/>
-    <text x="45.0" y="16" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#38bdf8">Escritorio</text>
+  <!-- Bottom-right crosshair -->
+  <g stroke="#3F3F46" stroke-width="1">
+    <line x1="517" y1="214" x2="527" y2="214"/>
+    <line x1="522" y1="209" x2="522" y2="219"/>
   </g>
 
-  <line x1="24" y1="56" x2="512" y2="56" stroke="#1e2938" stroke-width="1"/>
+  <!-- Subtle monumental hollow card index -->
+  <text x="514" y="128" text-anchor="end" class="display" font-size="84" font-weight="700" fill="none" stroke="#27272A" stroke-width="1.2" opacity="0.55" letter-spacing="-3">05</text>
 
-  <!-- Clean 2-Line Description -->
-  <g class="sans" font-size="13" fill="#a8b5c6">
-    <text x="24" y="84">Sistema de punto de venta y control de inventario con alertas</text>
-    <text x="24" y="106">de stock y gráficas vectoriales.</text>
-  </g>
+  <!-- Card top bar -->
+  <text x="22" y="30" class="mono" font-size="9.5" font-weight="600" fill="#E11D48" letter-spacing="1.2">[05]<tspan fill="#52525B">  ·  ESCRITORIO · C# 12 / .NET 10</tspan></text>
+  <rect x="418" y="15" width="96" height="22" fill="#141414" stroke="#3F3F46" stroke-width="1"/>
+  <text x="466.0" y="29.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#A1A1AA" letter-spacing="0.8">REPO PÚBLICO</text>
+  <line x1="22" y1="47" x2="514" y2="47" stroke="#222222" stroke-width="1"/>
 
-  <!-- 3-4 Clean Technology Chips -->
-  <g transform="translate(24, 146)">
-    <g transform="translate(0, 0)">
-        <rect x="0" y="0" width="64" height="28" rx="5" fill="#151e2b" stroke="#263447" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#38bdf8"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">C# 12</text>
-      </g>
-    <g transform="translate(72, 0)">
-        <rect x="0" y="0" width="78" height="28" rx="5" fill="#151e2b" stroke="#263447" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#38bdf8"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">.NET 10</text>
-      </g>
-    <g transform="translate(158, 0)">
-        <rect x="0" y="0" width="86" height="28" rx="5" fill="#151e2b" stroke="#263447" stroke-width="1"/>
-        <circle cx="11" cy="14" r="2.5" fill="#38bdf8"/>
-        <text x="19" y="18" class="sans" font-size="11.5" font-weight="600" fill="#e2e8f0">WinForms</text>
-      </g>
-  </g>
+  <!-- Title & Subtitle -->
+  <text x="22" y="81" class="display" font-size="19.5" font-weight="700" fill="#F4F4F5" letter-spacing="-0.4">GCP — POS &amp; Inventarios</text>
+  <text x="22" y="101" class="mono" font-size="9.8" font-weight="500" fill="#52525B" letter-spacing="0.5">PUNTO DE VENTA NATIVO WINDOWS FORMS</text>
+
+  <!-- Clean 2-line description -->
+  <text x="22" y="129" class="sans" font-size="12.5" fill="#A1A1AA">Sistema nativo POS e inventario en C# 12 y .NET 10 con</text>
+  <text x="22" y="148" class="sans" font-size="12.5" fill="#A1A1AA">analíticas vectoriales GDI+ a 60 FPS y alertas de stock.</text>
+
+  <!-- Bottom divider + stack chips + CTA -->
+  <line x1="22" y1="168" x2="514" y2="168" stroke="#222222" stroke-width="1"/>
+  <g transform="translate(22, 182)">
+      <rect x="0" y="0" width="47" height="24" fill="#141414" stroke="#222222" stroke-width="1"/>
+      <text x="23.5" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#A1A1AA">C# 12</text>
+    </g>
+  <g transform="translate(75, 182)">
+      <rect x="0" y="0" width="59" height="24" fill="#141414" stroke="#222222" stroke-width="1"/>
+      <text x="29.5" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#A1A1AA">.NET 10</text>
+    </g>
+  <g transform="translate(140, 182)">
+      <rect x="0" y="0" width="66" height="24" fill="#141414" stroke="#222222" stroke-width="1"/>
+      <text x="33.0" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#A1A1AA">WinForms</text>
+    </g>
+  <g transform="translate(212, 182)">
+      <rect x="0" y="0" width="44" height="24" fill="#141414" stroke="#222222" stroke-width="1"/>
+      <text x="22.0" y="15.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#A1A1AA">GDI+</text>
+    </g>
+  <text x="514" y="198" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#E11D48" letter-spacing="1">VER REPO ↗</text>
 </svg>

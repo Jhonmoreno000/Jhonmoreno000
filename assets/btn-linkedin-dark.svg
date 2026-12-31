@@ -1,12 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 34" width="114" height="34">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 38" width="132" height="38">
   <defs>
     <style>
-      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    </style>
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+</style>
   </defs>
-  <rect x="0.5" y="0.5" width="113" height="33" rx="7" fill="#112233" stroke="#234a6b" stroke-width="1"/>
-  <g transform="translate(13, 9)" fill="none" stroke="#38bdf8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="1.5" y="1.5" width="13" height="13" rx="2.5"/><path d="M5 7v4.5M5 4.8v.1M7.8 11.5V7m0 1.4c0-1 .8-1.6 1.8-1.6s1.6.7 1.6 1.8v2.9"/>
+  <rect x="0.5" y="0.5" width="131" height="37" fill="#101010" stroke="#3F3F46" stroke-width="1"/>
+  <g transform="translate(13, 11)" fill="none" stroke="#E11D48" stroke-width="1.5" stroke-linecap="square" stroke-linejoin="miter">
+    <rect x="1.5" y="1.5" width="13" height="13"/><path d="M5 7v4.5M5 4.8v.1M7.8 11.5V7m0 1.4c0-1 .8-1.6 1.8-1.6s1.6.7 1.6 1.8v2.9"/>
   </g>
-  <text x="36" y="21.5" class="sans" font-size="12.5" font-weight="600" fill="#38bdf8">LinkedIn</text>
+  <text x="36" y="23" class="mono" font-size="10.5" font-weight="600" fill="#F4F4F5" letter-spacing="0.9">LINKEDIN <tspan fill="#52525B">↗</tspan></text>
 </svg>

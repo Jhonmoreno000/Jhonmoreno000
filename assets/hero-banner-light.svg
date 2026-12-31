@@ -1,112 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 276" width="920" height="276">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 390" width="1100" height="390">
   <defs>
-    <linearGradient id="heroBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f8fafc"/>
-    </linearGradient>
-    <radialGradient id="heroGlow_light" cx="85%" cy="28%" r="48%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="heroDiv_light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d0d7de"/>
-      <stop offset="75%" stop-color="#d0d7de" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#d0d7de" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="heroDots_light" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#0284c7" fill-opacity="0.07"/>
+    <pattern id="heroGrid_light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E6E3DC" stroke-width="0.9"/>
     </pattern>
     <style>
-      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes softPulse { 0%, 100% { opacity: 0.9; transform: scale(1); } 50% { opacity: 0.25; transform: scale(1.6); } }
-      .pulseRing { transform-origin: 51px 147px; animation: softPulse 2.8s ease-in-out infinite; }
+      
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+
+      @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      .liveDot { animation: blinkDot 1.9s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect width="920" height="276" fill="#ffffff"/>
-  <path d="M 16,2 L 904,2 L 918,16 L 918,260 L 904,274 L 16,274 L 2,260 L 2,16 Z" fill="url(#heroBg_light)" stroke="#d0d7de" stroke-width="1.2"/>
-  <path d="M 16,2 L 904,2 L 918,16 L 918,260 L 904,274 L 16,274 L 2,260 L 2,16 Z" fill="url(#heroDots_light)"/>
-  <path d="M 16,2 L 904,2 L 918,16 L 918,260 L 904,274 L 16,274 L 2,260 L 2,16 Z" fill="url(#heroGlow_light)"/>
+  <rect x="0" y="0" width="1100" height="390" fill="#F5F4F0"/>
+  <rect x="0" y="0" width="1100" height="390" fill="url(#heroGrid_light)" opacity="0.55"/>
+  <rect x="0.5" y="0.5" width="1099" height="389" fill="none" stroke="#D4D0C8" stroke-width="1"/>
 
-  <!-- Subtle corner registration marks -->
-  <path d="M 886,12 L 908,12 L 908,34" fill="none" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.4"/>
-  <path d="M 12,242 L 12,264 L 34,264" fill="none" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.4"/>
+  <!-- Signature 2px crimson top progress rail -->
+  <rect x="0" y="0" width="1100" height="2" fill="#E11D48"/>
 
-  <!-- Bespoke right-side geometric isometric architecture motif (zero text clutter) -->
-  <g transform="translate(715, 34)" opacity="0.92">
-    <!-- Base isometric grid diamond -->
-    <polygon points="88,18 164,62 88,106 12,62" fill="#f1f5f9" fill-opacity="0.55" stroke="#d0d7de" stroke-width="1"/>
-    <line x1="50" y1="40" x2="126" y2="84" stroke="#0284c7" stroke-opacity="0.16" stroke-width="1"/>
-    <line x1="126" y1="40" x2="50" y2="84" stroke="#0284c7" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Top metadata bar -->
+  <line x1="0" y1="44" x2="1100" y2="44" stroke="#D4D0C8" stroke-width="1"/>
+  <rect x="44" y="19" width="7" height="7" fill="#E11D48"/>
+  <text x="60" y="26" class="mono" font-size="10.5" font-weight="600" fill="#0A0A0A" letter-spacing="1.6">JAM // ADSO_3237270</text>
+  <text x="550" y="26" text-anchor="middle" class="mono" font-size="10" font-weight="500" fill="#78716C" letter-spacing="1.6">01 // APRENDIZ ADSO — SENA · FICHA 3237270</text>
+  <rect x="814" y="19.5" width="6" height="6" fill="#E11D48" class="liveDot"/>
+  <text x="828" y="26" class="mono" font-size="10" font-weight="600" fill="#44403C" letter-spacing="1.4">PRÁCTICAS ABR 2027 · MEDELLÍN, CO</text>
 
-    <!-- Isometric core block 1 (Backend / Data) -->
-    <polygon points="88,28 124,49 88,70 52,49" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.1"/>
-    <polygon points="52,49 88,70 88,104 52,83" fill="#f1f5f9" stroke="#d0d7de" stroke-width="1"/>
-    <polygon points="88,70 124,49 124,83 88,104" fill="#f8fafc" stroke="#d0d7de" stroke-width="1"/>
-
-    <!-- Elevated translucent security plane -->
-    <polygon points="88,8 124,29 88,50 52,29" fill="#0284c7" fill-opacity="0.12" stroke="#0284c7" stroke-opacity="0.8" stroke-width="1.2"/>
-    <circle cx="88" cy="29" r="3.2" fill="#0284c7"/>
-
-    <!-- Vertical architectural connectors & satellite nodes -->
-    <line x1="28" y1="71" x2="28" y2="120" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="28" cy="120" r="2.8" fill="#0284c7" fill-opacity="0.65"/>
-    <line x1="148" y1="71" x2="148" y2="112" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="148" cy="112" r="2.8" fill="#059669" fill-opacity="0.75"/>
-    <line x1="88" y1="104" x2="88" y2="142" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
-    <circle cx="88" cy="145" r="3.5" fill="none" stroke="#0284c7" stroke-opacity="0.6" stroke-width="1.2"/>
+  <!-- Corner crosshairs -->
+  <g stroke="#A19D95" stroke-width="1" opacity="0.9">
+    <line x1="9" y1="14" x2="19" y2="14"/><line x1="14" y1="9" x2="14" y2="19"/><line x1="1081" y1="14" x2="1091" y2="14"/><line x1="1086" y1="9" x2="1086" y2="19"/><line x1="9" y1="376" x2="19" y2="376"/><line x1="14" y1="371" x2="14" y2="381"/><line x1="1081" y1="376" x2="1091" y2="376"/><line x1="1086" y1="371" x2="1086" y2="381"/>
   </g>
 
-  <!-- Primary Accent Marker -->
-  <rect x="46" y="36" width="44" height="3.5" rx="1.75" fill="#0284c7"/>
+  <!-- Monumental hollow section index -->
+  <text x="1062" y="242" text-anchor="end" class="display" font-size="168" font-weight="700" fill="none" stroke="#D4D0C8" stroke-width="1.5" letter-spacing="-4">01</text>
 
-  <!-- Full Name -->
-  <text x="46" y="80" class="sans" font-size="33" font-weight="800" fill="#0f172a" letter-spacing="0.4">JHON ANDERSON MORENO POSSO</text>
+  <!-- Brutalist Display Name -->
+  <text x="44" y="140" class="display" font-size="68" font-weight="700" fill="#0A0A0A" letter-spacing="-2.4">JHON <tspan fill="#44403C">ANDERSON</tspan></text>
+  <text x="44" y="206" class="display" font-size="68" font-weight="700" fill="#0A0A0A" letter-spacing="-2.4">MORENO POSSO<tspan fill="#E11D48">.</tspan></text>
 
-  <!-- Role Subtitle -->
-  <text x="46" y="115" class="sans" font-size="16.8" font-weight="600" fill="#0284c7">
-    Desarrollador de Software en formación (ADSO) <tspan fill="#64748b">·</tspan> Backend <tspan fill="#64748b">·</tspan> Ciberseguridad
-  </text>
+  <!-- Role + Instrument/Georgia serif accent + Coordinates -->
+  <text x="44" y="252" class="display" font-size="22" font-weight="700" fill="#0A0A0A" letter-spacing="0.4">FULL-STACK <tspan fill="#78716C" font-weight="500">&amp;</tspan> <tspan class="serif" font-size="26" font-weight="400" fill="#E11D48">DevSecOps</tspan><tspan class="mono" font-size="11" font-weight="500" fill="#78716C" letter-spacing="1.4">   //   DESARROLLADOR DE SOFTWARE · 6.2442°N 75.5812°W</tspan></text>
 
-  <!-- Location & Availability -->
-  <circle cx="51" cy="147" r="4" fill="#059669" fill-opacity="0.35" class="pulseRing"/>
-  <circle cx="51" cy="147" r="3.5" fill="#059669"/>
-  <text x="64" y="151.5" class="sans" font-size="14.2" font-weight="500" fill="#334155">
-    Medellín, Colombia <tspan fill="#64748b">·</tspan> Disponible para etapa productiva (<tspan fill="#0f172a" font-weight="600">Abril 2027</tspan>)
-  </text>
-
-  <!-- Clean Hairline Divider -->
-  <line x1="46" y1="182" x2="874" y2="182" stroke="url(#heroDiv_light)" stroke-width="1"/>
-
-  <!-- Clean Tech Stack Badges -->
-  <g transform="translate(46, 204)">
-      <rect x="0" y="0" width="64" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="13" cy="16" r="3" fill="#0284c7"/>
-      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="#0f172a">Java</text>
-    </g>
-    <g transform="translate(120, 204)">
-      <rect x="0" y="0" width="110" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="13" cy="16" r="3" fill="#0284c7"/>
-      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="#0f172a">TypeScript</text>
-    </g>
-    <g transform="translate(240, 204)">
-      <rect x="0" y="0" width="72" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="13" cy="16" r="3" fill="#0284c7"/>
-      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="#0f172a">React</text>
-    </g>
-    <g transform="translate(322, 204)">
-      <rect x="0" y="0" width="110" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="13" cy="16" r="3" fill="#0284c7"/>
-      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="#0f172a">PostgreSQL</text>
-    </g>
-    <g transform="translate(442, 204)">
-      <rect x="0" y="0" width="80" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="13" cy="16" r="3" fill="#0284c7"/>
-      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="#0f172a">Docker</text>
-    </g>
-    <g transform="translate(532, 204)">
-      <rect x="0" y="0" width="72" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="13" cy="16" r="3" fill="#0284c7"/>
-      <text x="23" y="20.5" class="sans" font-size="13" font-weight="600" fill="#0f172a">Linux</text>
-    </g>
+  <!-- 4-column heroSpecs grid -->
+  <rect x="44" y="292" width="1012" height="78" fill="#EEECE6" stroke="#D4D0C8" stroke-width="1"/>
+  <rect x="44" y="292" width="52" height="2" fill="#E11D48"/>
+  
+  <text x="62" y="320" class="mono" font-size="9.5" font-weight="600" fill="#78716C" letter-spacing="1.4">ROL_PRINCIPAL</text>
+  <text x="62" y="346" class="display" font-size="16" font-weight="700" fill="#0A0A0A">Full-Stack &amp; DevSecOps</text>
+<line x1="297" y1="292" x2="297" y2="370" stroke="#D4D0C8" stroke-width="1"/>
+  <text x="315" y="320" class="mono" font-size="9.5" font-weight="600" fill="#78716C" letter-spacing="1.4">PROGRAMA_SENA</text>
+  <text x="315" y="346" class="display" font-size="16" font-weight="700" fill="#0A0A0A">ADSO · Ficha 3237270</text>
+<line x1="550" y1="292" x2="550" y2="370" stroke="#D4D0C8" stroke-width="1"/>
+  <text x="568" y="320" class="mono" font-size="9.5" font-weight="600" fill="#78716C" letter-spacing="1.4">ENTORNO_OS</text>
+  <text x="568" y="346" class="display" font-size="16" font-weight="700" fill="#0A0A0A">Arch Linux · Docker</text>
+<line x1="803" y1="292" x2="803" y2="370" stroke="#D4D0C8" stroke-width="1"/>
+  <text x="821" y="320" class="mono" font-size="9.5" font-weight="600" fill="#78716C" letter-spacing="1.4">ETAPA_PRÁCTICA</text>
+  <text x="821" y="346" class="display" font-size="16" font-weight="700" fill="#E11D48">26 Abr 2027 · 6 meses</text>
 </svg>

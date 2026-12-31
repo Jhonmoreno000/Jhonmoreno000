@@ -1,29 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 96" width="100%" height="96">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 164" width="1100" height="164">
   <defs>
-    <linearGradient id="bgFt_dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050a10"/>
-      <stop offset="50%" stop-color="#08121d"/>
-      <stop offset="100%" stop-color="#050a10"/>
-    </linearGradient>
     <style>
-      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
-    </style>
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+</style>
   </defs>
 
-  <rect width="1100" height="96" fill="#030508"/>
-  <path d="M 16,6 L 242,6 L 254,14 L 846,14 L 858,6 L 1084,6 L 1094,16 L 1094,80 L 1084,90 L 16,90 L 6,80 L 6,16 Z" fill="url(#bgFt_dark)" stroke="#1b2a3b" stroke-width="1.4"/>
+  <rect x="0.5" y="0.5" width="1099" height="163" fill="#080808" stroke="#222222" stroke-width="1"/>
+  <rect x="0" y="0" width="1100" height="2" fill="#E11D48"/>
 
-  <path fill="#00ff88" fill-opacity="0.10" stroke="#00ff88" stroke-opacity="0.45" stroke-width="1.1">
-    <animate attributeName="d" dur="6s" repeatCount="indefinite"
-      values="M 16,74 Q 280,52 550,74 T 1084,68 L 1084,90 L 16,90 Z;
-              M 16,68 Q 280,86 550,64 T 1084,76 L 1084,90 L 16,90 Z;
-              M 16,74 Q 280,52 550,74 T 1084,68 L 1084,90 L 16,90 Z"/>
-  </path>
+  <!-- Metadata row -->
+  <text x="36" y="29" class="mono" font-size="9.5" font-weight="600" fill="#E11D48" letter-spacing="1.5">06 // CONTACTO DIRECTO</text>
+  <text x="1064" y="29" text-anchor="end" class="mono" font-size="9.2" font-weight="500" fill="#52525B" letter-spacing="1.1">A PARTIR DEL 26 DE ABRIL DE 2027 (6 MESES ETAPA PRÁCTICA)</text>
 
-  <text x="550" y="34" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#f8fafc" letter-spacing="0.4">
-    &quot;Talk is cheap. Show me the code.&quot; — Linus Torvalds
-  </text>
-  <text x="550" y="54" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#00ff88" letter-spacing="1.4">
-    JHON ANDERSON MORENO POSSO // ESTUDIANTE SENA ADSO // MEDELLIN, CO // LINUX · BACKEND · 2026-12-30
-  </text>
+  <!-- CTA Title + Button -->
+  <text x="36" y="83" class="display" font-size="38" font-weight="700" fill="#F4F4F5" letter-spacing="-1">¿CONSTRUIMOS <tspan class="serif" font-size="42" font-weight="400" fill="#A1A1AA">el siguiente</tspan> SISTEMA<tspan fill="#E11D48">?</tspan></text>
+
+  <g transform="translate(836, 51)">
+    <rect x="0" y="0" width="228" height="40" fill="#260912" stroke="#E11D48" stroke-width="1"/>
+    <text x="114" y="24" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#E11D48" letter-spacing="1.2">ABRIR PORTAFOLIO ↗</text>
+  </g>
+
+  <!-- 5-cell SYSTEM SPEC strip -->
+  <rect x="0" y="112" width="1100" height="52" fill="#101010"/>
+  <line x1="0" y1="112" x2="1100" y2="112" stroke="#222222" stroke-width="1"/>
+  <line x1="0" y1="163.5" x2="1100" y2="163.5" stroke="#222222" stroke-width="1"/>
+  
+  <text x="18" y="131" class="mono" font-size="8.2" font-weight="600" fill="#52525B" letter-spacing="1.2">PROGRAMA</text>
+  <text x="18" y="149" class="mono" font-size="10.2" font-weight="600" fill="#A1A1AA">ADSO · 3237270</text>
+<line x1="220" y1="112" x2="220" y2="164" stroke="#222222" stroke-width="1"/>
+  <text x="238" y="131" class="mono" font-size="8.2" font-weight="600" fill="#52525B" letter-spacing="1.2">CENTRO</text>
+  <text x="238" y="149" class="mono" font-size="10.2" font-weight="600" fill="#A1A1AA">SENA TEXTIL MEDELLÍN</text>
+<line x1="440" y1="112" x2="440" y2="164" stroke="#222222" stroke-width="1"/>
+  <text x="458" y="131" class="mono" font-size="8.2" font-weight="600" fill="#52525B" letter-spacing="1.2">OS</text>
+  <text x="458" y="149" class="mono" font-size="10.2" font-weight="600" fill="#A1A1AA">ARCH LINUX · DOCKER</text>
+<line x1="660" y1="112" x2="660" y2="164" stroke="#222222" stroke-width="1"/>
+  <text x="678" y="131" class="mono" font-size="8.2" font-weight="600" fill="#52525B" letter-spacing="1.2">EDGE</text>
+  <text x="678" y="149" class="mono" font-size="10.2" font-weight="600" fill="#A1A1AA">VERCEL GLOBAL</text>
+<line x1="880" y1="112" x2="880" y2="164" stroke="#222222" stroke-width="1"/>
+  <text x="898" y="131" class="mono" font-size="8.2" font-weight="600" fill="#52525B" letter-spacing="1.2">COORD</text>
+  <text x="898" y="149" class="mono" font-size="10.2" font-weight="600" fill="#A1A1AA">6.2442°N 75.5812°W</text>
 </svg>

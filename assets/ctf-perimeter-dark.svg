@@ -1,97 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 252" width="100%" height="252">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 258" width="1100" height="258">
   <defs>
-    <linearGradient id="bgCtf_dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050a10"/>
-      <stop offset="100%" stop-color="#08121d"/>
-    </linearGradient>
-    <pattern id="dotsCtf_dark" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#00ff88" fill-opacity="0.12"/>
-    </pattern>
     <style>
-      .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-      @keyframes railCtf { to { stroke-dashoffset: -36; } }
-      @keyframes blinkCtf { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
-      .rail { stroke-dasharray: 10 8; animation: railCtf 2s linear infinite; }
-      .cur { animation: blinkCtf 1s infinite; }
+      
+  .display { font-family: 'Space Grotesk', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+
+      @keyframes blinkLab { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      .cur { animation: blinkLab 1s infinite; }
     </style>
   </defs>
 
-  <rect width="1100" height="252" fill="#030508"/>
-  <path d="M 20,6 L 242,6 L 254,14 L 846,14 L 858,6 L 1080,6 L 1094,20 L 1094,232 L 1080,246 L 20,246 L 6,232 L 6,20 Z" fill="url(#bgCtf_dark)" stroke="#1b2a3b" stroke-width="1.5"/>
-  <path d="M 20,6 L 242,6 L 254,14 L 846,14 L 858,6 L 1080,6 L 1094,20 L 1094,232 L 1080,246 L 20,246 L 6,232 L 6,20 Z" fill="url(#dotsCtf_dark)"/>
-  <path d="M 20,6 L 242,6 L 254,14 L 846,14 L 858,6 L 1080,6 L 1094,20 L 1094,232 L 1080,246 L 20,246 L 6,232 L 6,20 Z" fill="none" stroke="#00ff88" stroke-width="1.4" stroke-opacity="0.55" class="rail"/>
+  <rect x="0.5" y="0.5" width="1099" height="257" fill="#101010" stroke="#222222" stroke-width="1"/>
+  <rect x="0" y="0" width="84" height="2" fill="#E11D48"/>
 
   <!-- Header -->
-  <rect x="28" y="21" width="8" height="8" fill="#00ff88"/>
-  <text x="44" y="29" class="mono" font-size="10.5" font-weight="800" fill="#f8fafc" letter-spacing="1.6">INTERACTIVE_LINUX_LAB // TERMINAL DE VISITANTES &amp; GITHUB ACTIONS</text>
-  <text x="1072" y="29" text-anchor="end" class="mono" font-size="9.5" font-weight="800" fill="#00ff88">WORKFLOW: ONLINE [REAL STATE]</text>
-  <line x1="26" y1="42" x2="1074" y2="42" stroke="#162433" stroke-width="1"/>
+  <line x1="0" y1="44" x2="1100" y2="44" stroke="#222222" stroke-width="1"/>
+  <rect x="28" y="19" width="7" height="7" fill="#E11D48"/>
+  <text x="44" y="26" class="mono" font-size="10" font-weight="600" fill="#F4F4F5" letter-spacing="1.4">06 // LABORATORIO INTERACTIVO LINUX &amp; GITHUB ACTIONS</text>
+  <text x="1072" y="26" text-anchor="end" class="mono" font-size="9.2" font-weight="600" fill="#E11D48" letter-spacing="1">WORKFLOW: ONLINE [REAL STATE]</text>
 
-  <!-- LEFT: CLEAN FULL-WIDTH LINUX CI TELEMETRY & COMMAND TERMINAL -->
-  <g transform="translate(28, 60)">
-    <text x="0" y="6" class="mono" font-size="9" font-weight="800" fill="#64748b" letter-spacing="1.2">01 // CONTADORES REALES &amp; CONSOLA WORKFLOW (DATA/SOC_STATE.JSON)</text>
+  <g stroke="#3F3F46" stroke-width="1" opacity="0.9">
+    <line x1="8" y1="12" x2="16" y2="12"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="1084" y1="12" x2="1092" y2="12"/><line x1="1088" y1="8" x2="1088" y2="16"/><line x1="8" y1="246" x2="16" y2="246"/><line x1="12" y1="242" x2="12" y2="250"/><line x1="1084" y1="246" x2="1092" y2="246"/><line x1="1088" y1="242" x2="1088" y2="250"/>
+  </g>
 
-    <!-- 3 Clean Telemetry Cards -->
+  <!-- Left: Real telemetry counters + Arch CLI -->
+  <g transform="translate(28, 66)">
+    <text x="0" y="4" class="mono" font-size="9" font-weight="600" fill="#52525B" letter-spacing="1.2">CONTADORES REALES (DATA/SOC_STATE.JSON)</text>
+
     <g transform="translate(0, 18)">
-      <rect width="154" height="60" fill="#071019" stroke="#1b2a3b" stroke-width="1"/>
-      <rect width="3" height="60" fill="#00ff88"/>
-      <text x="12" y="20" class="mono" font-size="8.2" font-weight="800" fill="#64748b">EVENTOS REALES</text>
-      <text x="12" y="47" class="mono" font-size="22" font-weight="900" fill="#f8fafc">1</text>
+      <rect width="154" height="60" fill="#080808" stroke="#222222" stroke-width="1"/>
+      <rect width="2" height="60" fill="#E11D48"/>
+      <text x="12" y="20" class="mono" font-size="8.2" font-weight="600" fill="#52525B">EVENTOS REALES</text>
+      <text x="12" y="47" class="mono" font-size="22" font-weight="700" fill="#F4F4F5">1</text>
 
       <g transform="translate(166, 0)">
-        <rect width="160" height="60" fill="#071019" stroke="#1b2a3b" stroke-width="1"/>
-        <rect width="3" height="60" fill="#00e5ff"/>
-        <text x="12" y="20" class="mono" font-size="8.2" font-weight="800" fill="#64748b">WAF / SQL / SAST</text>
-        <text x="12" y="46" class="mono" font-size="16" font-weight="900" fill="#00ff88">0<tspan fill="#64748b"> / </tspan><tspan fill="#00e5ff">0</tspan><tspan fill="#64748b"> / </tspan><tspan fill="#f59e0b">0</tspan></text>
+        <rect width="160" height="60" fill="#080808" stroke="#222222" stroke-width="1"/>
+        <text x="12" y="20" class="mono" font-size="8.2" font-weight="600" fill="#52525B">WAF / SQL / SAST</text>
+        <text x="12" y="46" class="mono" font-size="16" font-weight="700" fill="#F4F4F5">0<tspan fill="#52525B"> / </tspan>0<tspan fill="#52525B"> / </tspan>0</text>
       </g>
 
       <g transform="translate(338, 0)">
-        <rect width="154" height="60" fill="#071019" stroke="#1b2a3b" stroke-width="1"/>
-        <rect width="3" height="60" fill="#f59e0b"/>
-        <text x="12" y="20" class="mono" font-size="8.2" font-weight="800" fill="#64748b">VISITANTES</text>
-        <text x="12" y="47" class="mono" font-size="22" font-weight="900" fill="#f8fafc">1</text>
+        <rect width="154" height="60" fill="#080808" stroke="#222222" stroke-width="1"/>
+        <text x="12" y="20" class="mono" font-size="8.2" font-weight="600" fill="#52525B">VISITANTES</text>
+        <text x="12" y="47" class="mono" font-size="22" font-weight="700" fill="#F4F4F5">1</text>
       </g>
     </g>
 
-    <!-- Authentic Linux CLI Output Block -->
     <g transform="translate(0, 90)">
-      <rect width="492" height="80" fill="#040a10" stroke="#1b2a3b" stroke-width="1"/>
-      <rect width="3" height="80" fill="#00e5ff"/>
-      <text x="14" y="21" class="mono" font-size="9.2" font-weight="800" fill="#00ff88">jhon@linux-adso:~$ <tspan fill="#f8fafc">gh workflow view soc-interactive.yml</tspan></text>
-      <text x="14" y="41" class="mono" font-size="9" fill="#cbd5e1">last_cmd : <tspan fill="#00e5ff" font-weight="700">INIT_LINUX_LAB</tspan></text>
-      <text x="14" y="58" class="mono" font-size="9" fill="#cbd5e1">operator : <tspan fill="#00ff88" font-weight="700">@Jhonmoreno000</tspan>  ·  hash: <tspan fill="#f59e0b">SHA-256</tspan></text>
-      <rect x="472" y="10" width="7" height="12" fill="#00ff88" class="cur"/>
+      <rect width="492" height="78" fill="#080808" stroke="#222222" stroke-width="1"/>
+      <rect width="2" height="78" fill="#E11D48"/>
+      <text x="14" y="22" class="mono" font-size="9.2" font-weight="600" fill="#E11D48">jhon@arch-adso:~$ <tspan fill="#F4F4F5">gh workflow view soc-interactive.yml</tspan></text>
+      <text x="14" y="42" class="mono" font-size="9" fill="#A1A1AA">last_cmd : <tspan fill="#F4F4F5" font-weight="600">INIT_LINUX_LAB</tspan></text>
+      <text x="14" y="59" class="mono" font-size="9" fill="#A1A1AA">operator : <tspan fill="#F4F4F5" font-weight="600">@Jhonmoreno000</tspan>  ·  hash: <tspan fill="#E11D48">SHA-256</tspan></text>
+      <rect x="472" y="12" width="7" height="12" fill="#E11D48" class="cur"/>
     </g>
   </g>
 
-  <!-- Vertical Divider -->
-  <line x1="538" y1="54" x2="538" y2="232" stroke="#162433" stroke-width="1.2"/>
+  <line x1="538" y1="44" x2="538" y2="258" stroke="#222222" stroke-width="1"/>
 
-  <!-- RIGHT: VERIFIED VISITORS LEDGER -->
-  <text x="556" y="66" class="mono" font-size="9.2" font-weight="800" fill="#64748b" letter-spacing="1.2">02 // REGISTRO DE VISITANTES (FIRMADO CON SHA-256 POR GITHUB ACTIONS)</text>
-  <g transform="translate(556, 94)">
-        <rect x="0" y="-14" width="514" height="26" fill="#071019" stroke="#1b2a3b" stroke-width="1"/>
-        <rect x="0" y="-14" width="3" height="26" fill="#00ff88"/>
-        <text x="12" y="2.5" class="mono" font-size="9.5" font-weight="800" fill="#f8fafc">@Jhonmoreno000</text>
-        <text x="166" y="2.5" class="mono" font-size="8.8" font-weight="700" fill="#00ff88">INIT_LINUX_LAB</text>
-        <text x="344" y="2.5" class="mono" font-size="8.5" fill="#64748b">SHA:9f86d08188</text>
-        <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.5" fill="#64748b">2026-11-24</text>
-      </g>
-  <g transform="translate(556, 127)">
-      <rect x="0" y="-14" width="514" height="26" fill="none" stroke="#1b2a3b" stroke-opacity="0.7" stroke-dasharray="4 4" stroke-width="1"/>
-      <text x="14" y="2.5" class="mono" font-size="8.6" font-weight="700" fill="#64748b">SLOT_02 // ESPERANDO SIGUIENTE VISITANTE (FIRMA SHA-256)...</text>
-      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.2" fill="#00e5ff">[ LIBRE ]</text>
+  <!-- Right: Verified visitors ledger -->
+  <text x="556" y="70" class="mono" font-size="9" font-weight="600" fill="#52525B" letter-spacing="1.2">REGISTRO DE VISITANTES (FIRMADO SHA-256)</text>
+  <g transform="translate(556, 100)">
+      <rect x="0" y="-14" width="514" height="26" fill="#080808" stroke="#222222" stroke-width="1"/>
+      <rect x="0" y="-14" width="2" height="26" fill="#E11D48"/>
+      <text x="12" y="2.5" class="mono" font-size="9.5" font-weight="700" fill="#F4F4F5">@Jhonmoreno000</text>
+      <text x="164" y="2.5" class="mono" font-size="8.8" font-weight="600" fill="#E11D48">INIT_LINUX_LAB</text>
+      <text x="342" y="2.5" class="mono" font-size="8.4" fill="#52525B">SHA:9f86d08188</text>
+      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.4" fill="#52525B">2026-11-24</text>
     </g>
-  <g transform="translate(556, 160)">
-      <rect x="0" y="-14" width="514" height="26" fill="none" stroke="#1b2a3b" stroke-opacity="0.7" stroke-dasharray="4 4" stroke-width="1"/>
-      <text x="14" y="2.5" class="mono" font-size="8.6" font-weight="700" fill="#64748b">SLOT_03 // ESPERANDO SIGUIENTE VISITANTE (FIRMA SHA-256)...</text>
-      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.2" fill="#00e5ff">[ LIBRE ]</text>
+  <g transform="translate(556, 133)">
+      <rect x="0" y="-14" width="514" height="26" fill="none" stroke="#222222" stroke-dasharray="4 4" stroke-width="1"/>
+      <text x="14" y="2.5" class="mono" font-size="8.5" font-weight="600" fill="#52525B">SLOT_02 // ESPERANDO SIGUIENTE VISITANTE (FIRMA SHA-256)...</text>
+      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.2" fill="#52525B">[ LIBRE ]</text>
     </g>
-  <g transform="translate(556, 193)">
-      <rect x="0" y="-14" width="514" height="26" fill="none" stroke="#1b2a3b" stroke-opacity="0.7" stroke-dasharray="4 4" stroke-width="1"/>
-      <text x="14" y="2.5" class="mono" font-size="8.6" font-weight="700" fill="#64748b">SLOT_04 // ESPERANDO SIGUIENTE VISITANTE (FIRMA SHA-256)...</text>
-      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.2" fill="#00e5ff">[ LIBRE ]</text>
+  <g transform="translate(556, 166)">
+      <rect x="0" y="-14" width="514" height="26" fill="none" stroke="#222222" stroke-dasharray="4 4" stroke-width="1"/>
+      <text x="14" y="2.5" class="mono" font-size="8.5" font-weight="600" fill="#52525B">SLOT_03 // ESPERANDO SIGUIENTE VISITANTE (FIRMA SHA-256)...</text>
+      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.2" fill="#52525B">[ LIBRE ]</text>
     </g>
-  <text x="556" y="228" class="mono" font-size="8.8" font-weight="700" fill="#00e5ff">&gt;&gt; HAZ CLIC EN CUALQUIER COMANDO ABAJO PARA PROBAR EL WORKFLOW EN VIVO</text>
+  <g transform="translate(556, 199)">
+      <rect x="0" y="-14" width="514" height="26" fill="none" stroke="#222222" stroke-dasharray="4 4" stroke-width="1"/>
+      <text x="14" y="2.5" class="mono" font-size="8.5" font-weight="600" fill="#52525B">SLOT_04 // ESPERANDO SIGUIENTE VISITANTE (FIRMA SHA-256)...</text>
+      <text x="504" y="2.5" text-anchor="end" class="mono" font-size="8.2" fill="#52525B">[ LIBRE ]</text>
+    </g>
+  <text x="556" y="236" class="mono" font-size="8.6" font-weight="600" fill="#E11D48">&gt;&gt; SELECCIONA UN COMANDO ABAJO PARA EJECUTAR EL WORKFLOW EN VIVO</text>
 </svg>
