@@ -48,13 +48,13 @@ Aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el **SENA** con for
 
 <div align="center">
   <p>
-    <a href="https://github.com/Jhonmoreno000/PROYECTO-SENA-TIENDA-TEXTIL-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-textil-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-textil-light.svg?v=7" /><img src="./assets/project-textil-dark.svg?v=7" width="416" alt="D&D Textil — Marketplace Textil" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/dental-clinic-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-dental-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-dental-light.svg?v=7" /><img src="./assets/project-dental-dark.svg?v=7" width="416" alt="Dental Clinic ERP — Clean Architecture" /></picture></a>
+    <a href="https://github.com/Jhonmoreno000/PROYECTO-SENA-TIENDA-TEXTIL-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-textil-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-textil-light.svg?v=7" /><img src="./assets/project-textil-dark.svg?v=7" width="404" alt="D&D Textil — Marketplace Textil" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/dental-clinic-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-dental-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-dental-light.svg?v=7" /><img src="./assets/project-dental-dark.svg?v=7" width="404" alt="Dental Clinic ERP — Clean Architecture" /></picture></a>
   </p>
   <p>
-    <a href="https://github.com/Jhonmoreno000/NEXUS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nexus-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexus-light.svg?v=7" /><img src="./assets/project-nexus-dark.svg?v=7" width="416" alt="NEXUS — Database Engineering Simulator" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/architect-td"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-architect-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-architect-light.svg?v=7" /><img src="./assets/project-architect-dark.svg?v=7" width="416" alt="Architect-TD — DevOps & Ciberseguridad" /></picture></a>
+    <a href="https://github.com/Jhonmoreno000/NEXUS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nexus-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexus-light.svg?v=7" /><img src="./assets/project-nexus-dark.svg?v=7" width="404" alt="NEXUS — Database Engineering Simulator" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/architect-td"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-architect-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-architect-light.svg?v=7" /><img src="./assets/project-architect-dark.svg?v=7" width="404" alt="Architect-TD — DevOps & Ciberseguridad" /></picture></a>
   </p>
   <p>
-    <a href="https://github.com/Jhonmoreno000/GCP-GESTION-DE-PRODUCTOS-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gcp-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-gcp-light.svg?v=7" /><img src="./assets/project-gcp-dark.svg?v=7" width="416" alt="GCP — POS & Inventarios .NET 10" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/proyecto-todo-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-todo-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-todo-light.svg?v=7" /><img src="./assets/project-todo-dark.svg?v=7" width="416" alt="TODO API REST — Node.js & Docker" /></picture></a>
+    <a href="https://github.com/Jhonmoreno000/GCP-GESTION-DE-PRODUCTOS-"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-gcp-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-gcp-light.svg?v=7" /><img src="./assets/project-gcp-dark.svg?v=7" width="404" alt="GCP — POS & Inventarios .NET 10" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Jhonmoreno000/proyecto-todo-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-todo-dark.svg?v=7" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-todo-light.svg?v=7" /><img src="./assets/project-todo-dark.svg?v=7" width="404" alt="TODO API REST — Node.js & Docker" /></picture></a>
   </p>
 </div>
 
@@ -110,7 +110,7 @@ Aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el **SENA** con for
 ---
 
 <details>
-  <summary><strong>`05 //` Commits recientes y trayectoria (SENA ADSO)</strong></summary>
+  <summary><strong><code>05 //</code> Commits recientes y trayectoria (SENA ADSO)</strong></summary>
   <br>
   <div align="center">
     <picture>
@@ -122,7 +122,7 @@ Aprendiz de **Análisis y Desarrollo de Software (ADSO)** en el **SENA** con for
 </details>
 
 <details>
-  <summary><strong>`06 //` Laboratorio interactivo Linux &amp; GitHub Actions</strong></summary>
+  <summary><strong><code>06 //</code> Laboratorio interactivo Linux &amp; GitHub Actions</strong></summary>
   <br>
 
 > **Automatización en vivo:** Este módulo funciona con [`soc-interactive.yml`](./.github/workflows/soc-interactive.yml). Al enviar un comando mediante un Issue pre-configurado, GitHub Actions ejecuta [`scripts/process_soc_action.mjs`](./scripts/process_soc_action.mjs), actualiza los contadores reales del SVG y registra una firma `SHA-256` en la tabla de visitantes.
